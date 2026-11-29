@@ -85,6 +85,63 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "NOVEMBER 29, 2026",
+    "slug": "2026-11-29-china-telecom-xing41-domestic-compute",
+    "title": "China Telecom's open-weight model tests the limits of chip-based containment.",
+    "overview": "Renewed weekend coverage of Xing4.1-Preview highlights a material development from the preceding week: China Telecom has published model artifacts and technical details for a large model it says was pretrained using Huawei accelerators. The release warrants scrutiny, not a declaration that export controls have failed.",
+    "developments": [
+      {
+        "label": "CHINA / NOV 17–25 DISCLOSURES / DOMESTIC COMPUTE AND MODEL ACCESS",
+        "headline": "A 285-billion-parameter preview is publicly distributed with a developer-reported Ascend training run",
+        "fact": "Xingchen AGI Lab's preprint, submitted November 17 and revised November 23, describes pretraining on 8,192 Huawei Ascend 910C accelerators using MindSpore. The developer's public model card identifies Xing4.1-Preview as a sparse mixture-of-experts model with about 17 billion parameters active per token and a stated one-million-token context. The Hugging Face distribution lists Apache 2.0 licensing, and the ModelScope listing was updated November 25. The developer also advertises API access. Its published evaluations show mixed results against other Chinese models; some comparisons use different agent harnesses or external score sources. We have not independently run the model or audited the training cluster.",
+        "assessment": "The release provides tangible evidence of model-weight availability and a documented claim of domestic-accelerator pretraining, not proof of full semiconductor self-sufficiency. A Chinese telecom and cloud provider has commercial and policy incentives to expand its domestic hardware ecosystem; Huawei benefits from software adoption. U.S. policymakers have incentives to limit access to the most advanced compute while avoiding an unnecessarily costly loss of commercial leverage. One reported training run cannot establish relative cost, energy use, chip supply, yields, repeatability or parity with leading U.S. systems. Self-hosting may give operators more control over data routing, but requires adequate infrastructure and does not by itself establish security or legal compliance.",
+        "confidence": "HIGH: PUBLIC MODEL ARTIFACTS AND DATED DISCLOSURES · DEVELOPER-REPORTED: TRAINING AND PERFORMANCE · UNVERIFIED: COST AND SCALE",
+        "sources": [
+          [
+            "Xingchen AGI Lab — technical preprint, submitted November 17 and revised November 23",
+            "https://arxiv.org/abs/2611.22115v2"
+          ],
+          [
+            "Xingchen AGI Lab — public Xing4.1-Preview model card and weights",
+            "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+          ],
+          [
+            "Xingchen AGI Lab — native MindSpore model distribution",
+            "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-MindSpore"
+          ],
+          [
+            "ModelScope — developer's model distribution, updated November 25",
+            "https://modelscope.cn/models/XingChen-AGI/Xing4.1-Preview"
+          ]
+        ]
+      }
+    ],
+    "messaging": "China Telecom's November 2 corporate showcase explicitly promoted domestic chips and models. Treat that positioning as an interested party's strategy, just as U.S. vendors' claims of superior capability or efficiency require independent evidence. The relevant questions are reproducible performance, sustained compute supply, economics and actual deployment—not the nationality of a benchmark winner.",
+    "correction": "TIMING AND SCOPE: November 29 is the editorial date, not the model's launch date. The technical report predates this weekend's coverage and the public artifacts appeared during the preceding week. Pretraining on Ascend is a developer claim, not an independently verified statement that every development stage or component was free of foreign technology. Previous updates and corrections remain intact.",
+    "sources": [
+      [
+        "Xingchen AGI Lab — technical preprint, submitted November 17 and revised November 23",
+        "https://arxiv.org/abs/2611.22115v2"
+      ],
+      [
+        "Xingchen AGI Lab — public Xing4.1-Preview model card and weights",
+        "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+      ],
+      [
+        "Xingchen AGI Lab — native MindSpore model distribution",
+        "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-MindSpore"
+      ],
+      [
+        "ModelScope — developer's model distribution, updated November 25",
+        "https://modelscope.cn/models/XingChen-AGI/Xing4.1-Preview"
+      ],
+      [
+        "China Telecom — November 2 corporate technology showcase",
+        "https://www.chinatelecom.com.cn/ct/news/jtxw/169302.html"
+      ]
+    ]
+  },
+  {
     "date": "NOVEMBER 28, 2026",
     "slug": "2026-11-28-china-mineral-control-pause-japan-ai-safety-draft",
     "title": "China extends a specific U.S.-bound materials reprieve; Japan's AI policy panel proposes enforceable safety duties.",
