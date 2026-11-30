@@ -85,6 +85,93 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "NOVEMBER 30, 2026",
+    "slug": "2026-11-30-nvidia-compliance-china-robotics-eu-industrial-ai",
+    "title": "Nvidia expands chip tracking; China announces robotics export controls; Europe advances an industrial AI blueprint.",
+    "overview": "Three November 30 disclosures show how AI competition extends from advanced processors to cloud fleets, embodied systems and industrial data. The measures differ in legal force and implementation status.",
+    "developments": [
+      {
+        "label": "UNITED STATES / NOV 30 / CHIP DIVERSION AND CORPORATE OVERSIGHT",
+        "headline": "Nvidia plans mandatory fleet verification for non-U.S. neocloud providers",
+        "fact": "Nvidia announced that it will require its Fleet Intelligence tool for non-U.S. neocloud providers to verify product identity and location for Commerce Department audits. It says the tool, introduced in 2025, already covers more than 100,000 data-center GPUs. Its new chief compliance officer will report to the CEO and board; external candidates are still being evaluated. Its November 17 announcement described reporting by the existing national-security and trade-compliance teams to a board committee, with day-to-day reporting to the interim CEO.",
+        "assessment": "The requirement could improve traceability, but neither the reported coverage nor the announcement demonstrates that diversion has been prevented. Location verification alone does not identify every remote compute user. Nvidia has incentives to preserve overseas sales and reassure legislators; regulators need credible evidence of compliance. The new reporting arrangement merits scrutiny given the ongoing investigation described in our November 23 update. The practical independence of the compliance function, its relationship to the committee, enforcement and audit access remain questions, not findings of misconduct.",
+        "confidence": "HIGH: ANNOUNCED POLICY · COMPANY-REPORTED: COVERAGE · UNVERIFIED: EFFECTIVENESS",
+        "sources": [
+          [
+            "Nvidia — November 30 compliance expansion",
+            "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+          ],
+          [
+            "Nvidia — November 17 board oversight committee",
+            "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee"
+          ]
+        ]
+      },
+      {
+        "label": "CHINA / NOV 30 ANNOUNCEMENT / DEC 29 EFFECTIVE DATE",
+        "headline": "Beijing extends dual-use export licensing to parts of the robotics stack",
+        "fact": "China's Ministry of Commerce and customs administration published Announcement 63, effective December 29, 2026. It covers specified legged and wheel-legged robots, certain dedicated components, and specified software and technology, including data collection and model-training systems designed for legged robots. Covered exports require authorization. A ministry spokesperson cited dual-use risks and nonproliferation obligations and said qualifying applications would be approved.",
+        "assessment": "The software scope matters because embodied AI depends on training, simulation and deployment infrastructure as well as hardware. Beijing invokes security considerations similar in broad principle to those used by Washington, while retaining influence over outbound industrial technology. That is not proof of retaliation for U.S. chip controls. Licensing could raise costs for overseas integrators and Chinese exporters; actual effects depend on interpretation, approvals and enforcement. It is not a blanket robotics export ban.",
+        "confidence": "HIGH: OFFICIAL NOTICE AND EFFECTIVE DATE · UNCERTAIN: LICENSING OUTCOMES",
+        "sources": [
+          [
+            "China Ministry of Commerce and customs — Announcement 63, November 30 (Chinese original)",
+            "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+          ],
+          [
+            "China Ministry of Commerce — November 30 spokesperson explanation (Chinese original)",
+            "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"
+          ]
+        ]
+      },
+      {
+        "label": "EUROPEAN UNION / NOV 30 / INDUSTRIAL AI AND DATA",
+        "headline": "Commission receives accelerated industrial AI recommendations",
+        "fact": "The European Commission announced that its industrial AI envoy delivered an initial blueprint on November 30, ahead of the previously planned March report. The Commission identified healthcare, manufacturing and agriculture as priorities. At the official technical briefing, the envoy advocated open architectures, model choice and easier sharing of industrial and publicly funded data.",
+        "assessment": "Europe is seeking to convert sector expertise and proprietary data into AI adoption rather than relying exclusively on frontier-model leadership. Industrial operators may benefit from interoperability but have incentives to protect trade secrets, privacy and competitive advantage; infrastructure vendors may favor lock-in. Recommendations do not establish new data-access rights, funding commitments or measurable adoption. Implementation and safeguards should be assessed separately from the Commission's sovereignty and competitiveness messaging.",
+        "confidence": "HIGH: HANDOVER AND ATTRIBUTED RECOMMENDATIONS · UNVERIFIED: IMPLEMENTATION",
+        "sources": [
+          [
+            "European Commission — November 30 industrial AI blueprint handover",
+            "https://cyprus.representation.ec.europa.eu/news/president-von-der-leyen-receives-blueprint-power-europes-economy-industrial-ai-2026-11-30_en?prefLang=es"
+          ],
+          [
+            "European Commission audiovisual service — November 30 technical briefing",
+            "https://acceptance.audiovisual.ec.europa.eu/en/media/video/I-262761"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Nvidia's national-security assurances, Beijing's nonproliferation rationale and Brussels' human-centered competitiveness framing each express institutional objectives. Apply the same test to all three: what changed in enforceable rules, who is accountable, what evidence establishes compliance, and what costs or tradeoffs remain? No independent model outputs or evaluations are claimed here.",
+    "correction": "STATUS AND SCOPE: November 30 is the announcement date for all three developments. China's robotics measures take effect December 29. Nvidia announced a corporate requirement, not a new U.S. statute; the EU blueprint is advisory. Nvidia's disclosure supplements our November 23 reporting without resolving the investigation. Earlier sources and correction notes are unchanged.",
+    "sources": [
+      [
+        "Nvidia — November 30 compliance expansion",
+        "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+      ],
+      [
+        "Nvidia — November 17 board oversight committee",
+        "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee"
+      ],
+      [
+        "China Ministry of Commerce and customs — Announcement 63, November 30 (Chinese original)",
+        "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+      ],
+      [
+        "China Ministry of Commerce — November 30 spokesperson explanation (Chinese original)",
+        "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"
+      ],
+      [
+        "European Commission — November 30 industrial AI blueprint handover",
+        "https://cyprus.representation.ec.europa.eu/news/president-von-der-leyen-receives-blueprint-power-europes-economy-industrial-ai-2026-11-30_en?prefLang=es"
+      ],
+      [
+        "European Commission audiovisual service — November 30 technical briefing",
+        "https://acceptance.audiovisual.ec.europa.eu/en/media/video/I-262761"
+      ]
+    ]
+  },
+  {
     "date": "NOVEMBER 29, 2026",
     "slug": "2026-11-29-china-telecom-xing41-domestic-compute",
     "title": "China Telecom's open-weight model tests the limits of chip-based containment.",
