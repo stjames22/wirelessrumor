@@ -85,6 +85,93 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 1, 2026",
+    "slug": "2026-12-01-frontier-training-pause-asean-digital-trade-chat-data",
+    "title": "Anthropic reports a frontier training delay; China-ASEAN digital trade advances; chatbot privacy faces a bankruptcy test.",
+    "overview": "New disclosures and scheduled December 1 milestones highlight three different forms of AI governance: control over development, regional digital integration and the rights of users when an AI business changes hands.",
+    "developments": [
+      {
+        "label": "UNITED STATES + UNITED KINGDOM / NOV 30 / FRONTIER GOVERNANCE",
+        "headline": "Anthropic reports a training delay as Britain seeks international safety commitments",
+        "fact": "In a November 30 essay, Anthropic CEO Dario Amodei said the company had postponed its next major pretraining run from November to January 2027 or later, while smaller research efforts continue. He described a trial two-week restriction on using newly trained frontier models to improve successors and advocated a longer statutory waiting period, external review and risk-based restrictions. Separately, the UK government announced a new AI Cabinet committee and proposed a Manchester Compact on AI safety during its 2027 G20 presidency.",
+        "assessment": "A reported delay in training is more concrete than a general promise of caution, but it is not a halt to AI development. Neither the company statement nor the UK announcement proves that autonomous recursive self-improvement has occurred or that the proposed safeguards will work. Anthropic has incentives to reduce risk and to make competitors bear comparable safety costs; compliance requirements could also disadvantage challengers. Britain has incentives to shape international norms and attract investment. Watch for independent assessments, actual training milestones, clear legal thresholds and broad participation rather than treating announcements as enforcement.",
+        "confidence": "HIGH: ANNOUNCEMENTS · COMPANY-REPORTED: TRAINING DECISIONS · UNCERTAIN: EFFECTIVENESS",
+        "sources": [
+          [
+            "Dario Amodei — November essay, We Must Pace the Frontier, Part 2",
+            "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          ],
+          [
+            "UK Prime Minister's Office — November 30 AI safety announcement",
+            "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+          ]
+        ]
+      },
+      {
+        "label": "CHINA + ASEAN / DEC 1 / REGIONAL DIGITAL TRADE",
+        "headline": "China-ASEAN trade upgrade reaches its announced effective date",
+        "fact": "The November 16 ASEAN-China summit statement set December 1, 2026 as the entry-into-force date for the ACFTA 3.0 upgrade and called on remaining parties to finish domestic procedures. China's Commerce Ministry describes a new digital-economy framework encompassing AI cooperation, interoperable trade systems and digital infrastructure, alongside standards and supply-chain coordination. The protocol was signed in October 2025.",
+        "assessment": "Regional rules and shared infrastructure can expand markets for Chinese AI providers and give Southeast Asian firms more supplier options. ASEAN members also have incentives to retain access to U.S. technology and protect their own policy autonomy. This is not evidence that every member has completed ratification, that sensitive data can now flow without restriction, or that U.S. semiconductor controls have been displaced. Implementation and actual adoption are the relevant tests of Beijing's integration narrative.",
+        "confidence": "HIGH: ANNOUNCED EFFECTIVE DATE AND SCOPE · UNCERTAIN: PARTY-BY-PARTY IMPLEMENTATION",
+        "sources": [
+          [
+            "China Ministry of Commerce — November 16 official Q&A (Chinese original)",
+            "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_6f60762e184145c4beda3aa4c692c260.html"
+          ],
+          [
+            "ASEAN — November 16 summit chair statement, paragraphs 14 and 23",
+            "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-29th-ASEAN-China-Summit.pdf"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 1 SCHEDULED AUCTION / DATA GOVERNANCE",
+        "headline": "Character.AI bankruptcy puts conversational privacy to a legal test",
+        "fact": "North Carolina's November 30 release reports that 42 attorneys general oppose a proposed Character.AI asset sale and that a court-appointed privacy ombudsman will advise on proposed transfers. California's November 24 release identifies December 1 as the scheduled auction date and says the assets include chat histories associated with over 21 million U.S. accounts, including more than 2.1 million registered to minors. The coalition asks for protections or exclusion of sensitive records. No auction outcome or final transfer order has been verified for this update.",
+        "assessment": "This exposes a risk distinct from inference routing: promises about data handling must survive ownership changes and insolvency. Creditors may seek to maximize recovery; purchasers may value conversational records; consumers and regulators seek durable restrictions. The attorneys general are litigants, not neutral adjudicators. Their assertions about legal violations and sale terms are not final judicial findings. Watch for the ombudsman's report, binding sale conditions and enforceable deletion or consent rights.",
+        "confidence": "HIGH: OFFICIAL OBJECTIONS AND SCHEDULE · UNVERIFIED: AUCTION OUTCOME",
+        "sources": [
+          [
+            "North Carolina Department of Justice — November 30 objection and ombudsman",
+            "https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/"
+          ],
+          [
+            "California Department of Justice — November 24 asset-sale objection",
+            "https://oag.ca.gov/node/633342"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Safety pledges from industry, diplomatic claims about integration and privacy arguments from state prosecutors all warrant the same scrutiny: identify the interested party, distinguish enforceable commitments from aspirations, and look for observable outcomes. This is editorial synthesis, not a panel of independently queried models.",
+    "correction": "DATES AND STATUS: Anthropic and UK announcements were made November 30. December 1 is the announced ACFTA effective date and the scheduled Character.AI auction date; we do not claim that all parties have ratified the protocol or that the auction or transfer is complete. The frontier proposals supplement our November 23 coverage; they do not establish new law. Earlier reporting and corrections are unchanged.",
+    "sources": [
+      [
+        "Dario Amodei — November essay, We Must Pace the Frontier, Part 2",
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      ],
+      [
+        "UK Prime Minister's Office — November 30 AI safety announcement",
+        "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+      ],
+      [
+        "China Ministry of Commerce — November 16 official Q&A (Chinese original)",
+        "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_6f60762e184145c4beda3aa4c692c260.html"
+      ],
+      [
+        "ASEAN — November 16 summit chair statement, paragraphs 14 and 23",
+        "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-29th-ASEAN-China-Summit.pdf"
+      ],
+      [
+        "North Carolina Department of Justice — November 30 objection and ombudsman",
+        "https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/"
+      ],
+      [
+        "California Department of Justice — November 24 asset-sale objection",
+        "https://oag.ca.gov/node/633342"
+      ]
+    ]
+  },
+  {
     "date": "NOVEMBER 30, 2026",
     "slug": "2026-11-30-nvidia-compliance-china-robotics-eu-industrial-ai",
     "title": "Nvidia expands chip tracking; China announces robotics export controls; Europe advances an industrial AI blueprint.",
