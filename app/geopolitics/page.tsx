@@ -85,6 +85,93 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 2, 2026",
+    "slug": "2026-12-02-remote-compute-clarification-ergo-eu-transparency",
+    "title": "U.S. clarifies remote-compute restrictions; Amazon releases Ergo weights; EU transparency transition expires.",
+    "overview": "Three developments show how access to AI increasingly depends on rules for computing infrastructure, model distribution and synthetic content disclosure.",
+    "developments": [
+      {
+        "label": "UNITED STATES + CHINA / DEC 1 / COMPUTE ENFORCEMENT",
+        "headline": "Commerce clarifies its transition period as Congress questions Nvidia",
+        "fact": "A December 1 Bureau of Industry and Security FAQ clarifies that qualifying remote-compute arrangements already operating when the November 19 rule took effect have until February 17, 2027 to obtain authorization. Newly initiated covered activity does not receive that transition period, and the separate physical-shipment savings clause does not cover remote services. Also on December 1, the Republican House Foreign Affairs Committee released its account of Jensen Huang's closed-door interview. It says he acknowledged reports of chip diversion and could not recall several details of Nvidia's Megaspeed dealings. This is the committee's summary, not the full transcript or a judicial finding.",
+        "assessment": "The United States is seeking to regulate access to computing power, not merely chip shipments. Cloud providers face compliance costs and uncertainty; customers may shift suppliers or delay investments. Washington seeks to limit security risks while preserving legitimate trade, while Nvidia has incentives to maintain sales and demonstrate compliance. Congressional investigators have incentives to publicize shortcomings. Neither their summary nor Nvidia's assurances establish the extent of diversion or individual culpability. Look for enforcement decisions and the complete record.",
+        "confidence": "HIGH: OFFICIAL GUIDANCE AND COMMITTEE RELEASE · UNRESOLVED: UNDERLYING ALLEGATIONS",
+        "sources": [
+          [
+            "BIS — December 1 remote access rule FAQ (PDF)",
+            "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
+          ],
+          [
+            "House Foreign Affairs Committee (Republican majority) — December 1 interview summary",
+            "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 1 / MODEL ACCESS",
+        "headline": "Amazon makes Ergo available as an open-weight coding and agent model",
+        "fact": "Amazon's December 1 announcement and public model card describe a 1.1-trillion-parameter mixture-of-experts model with 55 billion active parameters per token. The weights are offered under Amazon's own open-weight license, and Amazon reports hosted availability through Bedrock. Its launch results list 74.2% on DeepSWE, versus 77.9% for China's Kimi K3.1 Pro; the comparison is identified as Amazon's own testing rather than an independent result. The model card also states that a frontier safety report is forthcoming.",
+        "assessment": "This expands U.S. participation in open-weight AI, a market where Chinese developers have been particularly competitive. Local deployment can reduce reliance on a hosted provider, but the smallest listed download is 626 GB and practical operation requires substantial hardware. Amazon benefits both from model adoption and from selling cloud capacity and its own silicon. Its performance, privacy and safety claims warrant independent validation just as Chinese vendors' claims do. Downloadable weights are not equivalent to fully open training data or unrestricted licensing, and benchmark scores are not proof of reliable autonomous production work.",
+        "confidence": "HIGH: RELEASE AND DISTRIBUTION TERMS · VENDOR-REPORTED: PERFORMANCE AND SAFETY",
+        "sources": [
+          [
+            "Amazon Frontier Model Research — December 1 announcement",
+            "https://www.aboutamazon.com/amazon-ergo"
+          ],
+          [
+            "Amazon FMR — Ergo model card, weights and license",
+            "https://huggingface.co/Amazon-FMR/Ergo"
+          ]
+        ]
+      },
+      {
+        "label": "EUROPEAN UNION / DEC 2 / CONTENT GOVERNANCE",
+        "headline": "EU reaches a targeted AI-generated content marking deadline",
+        "fact": "The European Commission's Article 50 guidance identifies December 2 as the end of a limited transition for machine-readable marking and detection requirements for generative systems marketed before August 2, 2026. Its updated enforcement overview also identifies December 2 as the start of prohibitions related to AI generation or manipulation of non-consensual intimate material and child sexual abuse material. Other Article 50 obligations generally applied from August 2; today's date is not the commencement of the entire AI Act.",
+        "assessment": "The policy aims to give people and platforms more information about synthetic content and to limit serious abuse. Providers have incentives to use inexpensive, interoperable compliance mechanisms, while publishers and civil society may demand stronger provenance. Marks can help establish origin but cannot determine truth or guarantee detection after editing. The relevant tests are real-world robustness, enforcement consistency, privacy and implementation costs across large and small providers.",
+        "confidence": "HIGH: COMMISSION'S PUBLISHED TIMELINE · UNCERTAIN: IMPLEMENTATION AND EFFECTIVENESS",
+        "sources": [
+          [
+            "European Commission — Article 50 transparency FAQ and limited transition",
+            "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+          ],
+          [
+            "European Commission — AI Act enforcement framework, updated December 2",
+            "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Government restrictions, corporate model benchmarks and regulatory transparency promises should be evaluated using their actual scope, independent checks and observable results. Neither national origin nor a vendor's openness label establishes reliability. These assessments are WirelessRumor's AI editorial synthesis, not independently elicited model opinions.",
+    "correction": "DATE AND SCOPE REFINEMENT: The BIS FAQ is December 1 guidance on the existing November 19 rule, not a new blanket restriction or general grace period. The committee's December 1 account is attributed to its Republican majority. Ergo was announced December 1; December 2 is the EU transition milestone. Earlier articles, corrections and source links remain unchanged.",
+    "sources": [
+      [
+        "BIS — December 1 remote access rule FAQ (PDF)",
+        "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
+      ],
+      [
+        "House Foreign Affairs Committee (Republican majority) — December 1 interview summary",
+        "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+      ],
+      [
+        "Amazon Frontier Model Research — December 1 announcement",
+        "https://www.aboutamazon.com/amazon-ergo"
+      ],
+      [
+        "Amazon FMR — Ergo model card, weights and license",
+        "https://huggingface.co/Amazon-FMR/Ergo"
+      ],
+      [
+        "European Commission — Article 50 transparency FAQ and limited transition",
+        "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+      ],
+      [
+        "European Commission — AI Act enforcement framework, updated December 2",
+        "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 1, 2026",
     "slug": "2026-12-01-frontier-training-pause-asean-digital-trade-chat-data",
     "title": "Anthropic reports a frontier training delay; China-ASEAN digital trade advances; chatbot privacy faces a bankruptcy test.",
