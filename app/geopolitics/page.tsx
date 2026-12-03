@@ -85,6 +85,126 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 3, 2026",
+    "slug": "2026-12-03-deepseek-release-gates-chip-oversight-cryptography-provenance",
+    "title": "DeepSeek defines frontier release gates; Nvidia faces new scrutiny; cryptography and provenance move into deployment.",
+    "overview": "New disclosures illustrate how model access, export compliance and trust in digital infrastructure are becoming operational governance questions.",
+    "developments": [
+      {
+        "label": "CHINA / DECEMBER / MODEL ACCESS",
+        "headline": "DeepSeek sets conditions on releasing frontier model weights",
+        "fact": "DeepSeek's December 2026 systemic-risk policy summary distinguishes downloadable weights from hosted services. It sets three risk tiers by domain, requires committee approval for open-weight releases at L2 or above, and requires an internally documented safety margin before L3 weights can be released. It also commits to evaluating download candidates without hosted-service protections and publishing evaluation summaries, including external assessments.",
+        "assessment": "A prominent Chinese open-weight developer is adopting release gates resembling those used by some Western labs. This is not a blanket end to open weights or a Chinese government ban. Downloadable models support local control and independent research but cannot rely on provider-side safeguards. DeepSeek has incentives both to sustain adoption and to demonstrate responsible governance. Relative thresholds can shift as competing models improve; independent evaluations and actual release decisions are needed to judge implementation.",
+        "confidence": "HIGH: PUBLISHED COMPANY POLICY · UNVERIFIED: IMPLEMENTATION",
+        "sources": [
+          [
+            "DeepSeek — December 2026 systemic risk policy summary (PDF)",
+            "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES + CHINA / DEC 2–3 / SEMICONDUCTOR OVERSIGHT",
+        "headline": "New congressional records expose competing accounts of chip compliance",
+        "fact": "The Republican House Foreign Affairs Committee's December 2 summary attributes to Nvidia general counsel Tim Teter an account of Chinese companies providing feedback on proposed H200 sale conditions, which he communicated to U.S. officials at their request. It also says Nvidia may not have relayed its Megaspeed sales block to regional equipment manufacturers. In his December 3 prepared Senate testimony, CEO Jensen Huang says he believed Nvidia had not sold restricted chips to customers it expected to divert them, and says he did not believe Megaspeed was diverting chips. Ranking member Elizabeth Warren's opening statement disputes his account and alleges deliberate misconduct.",
+        "assessment": "The newly disclosed account raises questions about regulator-industry consultation, downstream distribution and whether compliance measures matched known risks. Nvidia benefits from export access and has incentives to defend past conduct; Chinese customers seek compute access; lawmakers seek accountability and may favor stronger controls. The House summary is not a full transcript, the CEO's statement is not independent verification, and the senator's allegations are not adjudicated facts. It remains unclear whether any customer feedback changed the final licensing conditions or what investigators will establish.",
+        "confidence": "HIGH: PUBLISHED STATEMENTS · UNRESOLVED: COMPLIANCE AND CULPABILITY",
+        "sources": [
+          [
+            "House Foreign Affairs Committee (Republican majority) — December 2 Teter interview summary",
+            "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+          ],
+          [
+            "Senate Banking Committee — December 3 hearing",
+            "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+          ],
+          [
+            "Jensen Huang — prepared testimony (PDF)",
+            "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+          ],
+          [
+            "Senator Elizabeth Warren — December 3 opening statement",
+            "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 2 / CRYPTOGRAPHIC SECURITY",
+        "headline": "NSA and eight technology firms urge faster post-quantum migration",
+        "fact": "On December 2, NSA called for immediate acceleration of post-quantum cryptography for national security systems, citing undisclosed recent findings from frontier AI companies affecting some current cryptographic systems alongside existing quantum-computing concerns. A joint statement published the same day by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorses faster adoption of NIST post-quantum standards.",
+        "assessment": "The coordinated warning is material because it connects frontier AI research to infrastructure security priorities. It does not establish that AI has broken widely used encryption, or identify the affected algorithms, attack cost or timeline. Government agencies seek to reduce exposure; vendors also benefit from demand for upgrades and managed infrastructure. Organizations can prioritize migration and inventory dependencies without speculating about undisclosed vulnerabilities. Independent technical evidence is needed to assess the underlying capability.",
+        "confidence": "HIGH: PUBLISHED ADVISORY AND JOINT STATEMENT · UNKNOWN: SPECIFIC DISCOVERIES",
+        "sources": [
+          [
+            "NSA — December 2 post-quantum transition advisory announcement",
+            "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          ],
+          [
+            "Eight technology companies — December 2 joint statement via OpenAI",
+            "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+          ]
+        ]
+      },
+      {
+        "label": "EUROPE / DEC 2 / DEPLOYED CONTENT PROVENANCE",
+        "headline": "Mistral makes output marking available across its products",
+        "fact": "Mistral announced December 2 availability of watermarks, signed C2PA metadata for supported files and detection tools. Vibe enables marking by default with stated exceptions; API and Studio marking is opt-in. Private-cloud rollout is ongoing and self-hosted users must configure their systems. Mistral acknowledges that statistical watermark detection can miss marked text or incorrectly flag unmarked text.",
+        "assessment": "This is a concrete implementation following the EU transparency milestone covered yesterday, not another regulatory deadline. Provenance tools may aid publishers and users but cannot establish factual accuracy, identify every AI output or prove human authorship when a mark is absent. Mistral has incentives to demonstrate compliance and minimize customer friction. Independent testing of detection, transformation robustness and real deployment coverage remains necessary.",
+        "confidence": "HIGH: PRODUCT ANNOUNCEMENT AND DOCUMENTATION · UNVERIFIED: REAL-WORLD DETECTION",
+        "sources": [
+          [
+            "Mistral — December 2 content authenticity announcement",
+            "https://mistral.ai/news/content-authenticity/"
+          ],
+          [
+            "Mistral — output marking technical documentation",
+            "https://docs.mistral.ai/resources/ai-act-output-marking"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Apply the same evidentiary standard to Chinese and Western labs, government officials and industry coalitions. A policy commitment, corporate assurance or political allegation is not proof of implementation or underlying capability. These are WirelessRumor's AI editorial assessments, not independently elicited model outputs.",
+    "correction": "DATE AND SCOPE: DeepSeek's policy is dated December 2026 without a specific day in the document. The House summary, cryptography statements and Mistral launch are dated December 2; Senate testimony is dated December 3. The full congressional hearing record and undisclosed cryptographic findings remain unverified. Prior editorials and corrections are retained.",
+    "sources": [
+      [
+        "DeepSeek — December 2026 systemic risk policy summary (PDF)",
+        "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+      ],
+      [
+        "House Foreign Affairs Committee (Republican majority) — December 2 Teter interview summary",
+        "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+      ],
+      [
+        "Senate Banking Committee — December 3 hearing",
+        "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      ],
+      [
+        "Jensen Huang — prepared testimony (PDF)",
+        "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+      ],
+      [
+        "Senator Elizabeth Warren — December 3 opening statement",
+        "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+      ],
+      [
+        "NSA — December 2 post-quantum transition advisory announcement",
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      ],
+      [
+        "Eight technology companies — December 2 joint statement via OpenAI",
+        "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+      ],
+      [
+        "Mistral — December 2 content authenticity announcement",
+        "https://mistral.ai/news/content-authenticity/"
+      ],
+      [
+        "Mistral — output marking technical documentation",
+        "https://docs.mistral.ai/resources/ai-act-output-marking"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 2, 2026",
     "slug": "2026-12-02-remote-compute-clarification-ergo-eu-transparency",
     "title": "U.S. clarifies remote-compute restrictions; Amazon releases Ergo weights; EU transparency transition expires.",
