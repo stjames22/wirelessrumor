@@ -85,6 +85,101 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 4, 2026",
+    "slug": "2026-12-04-ai-financing-local-health-models-financial-governance",
+    "title": "China signals more AI financing support; local medical models and financial-sector governance test the limits of adoption.",
+    "overview": "Three developments illuminate the competition over AI capital, local control of sensitive data and institutional accountability.",
+    "developments": [
+      {
+        "label": "CHINA / DEC 3–4 / AI FINANCING",
+        "headline": "China's central bank signals further financing support for AI developers",
+        "fact": "At a December 3 symposium co-hosted with the IMF in Shanghai, People's Bank of China governor Pan Gongsheng said the bank would improve financing channels for AI companies and study AI's effects on growth, inflation and financial stability. A December 4 government account reports that Pan contrasted the equity-oriented financing of major Chinese model developers with risky borrowing and credit arrangements elsewhere. No specific new funding amount or eligibility rules were announced in the cited account.",
+        "assessment": "The policy signal matters because capital access can shape model development alongside chips and energy. Pan's comparison is an attributed judgment, not an audited cross-country balance-sheet analysis. Beijing has incentives to promote its financing system and domestic AI sector, just as Western firms and policymakers have incentives to portray their investment ecosystem as sustainable. The actual leverage, funding conditions, returns and cross-border exposures require comparable evidence.",
+        "confidence": "HIGH: OFFICIAL POLICY SIGNAL · UNVERIFIED: COMPARATIVE FINANCIAL HEALTH",
+        "sources": [
+          [
+            "PBOC — official December 4 meeting announcement listing",
+            "https://wzdig.pbc.gov.cn/search/pcRender?pageId=c177a85bd02b4114bebebd210809f691"
+          ],
+          [
+            "State Council Information Office — December 4 report of Pan's remarks",
+            "https://english.scio.gov.cn/m/pressroom/2026-12/04/content_118800276.html"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 3 / MODEL ACCESS AND HEALTH DATA",
+        "headline": "Google releases downloadable MedGemma 2 models for local health workflows",
+        "fact": "Google announced two MedGemma 2 checkpoints on December 3, including a compact E4B version and a 26B mixture-of-experts version. Its developer documentation describes offline client-device support for the smaller model and local server deployment for the larger one. Developers can integrate record retrieval and guideline tools. Google explicitly says the models are not clinical-grade without further adaptation and validation; access is subject to its health AI terms.",
+        "assessment": "Local inference offers a practical alternative to sending sensitive records to a remote model provider, but it does not by itself guarantee privacy or safe care. Permissions, logging, connected tools, security and clinical validation still matter. Google benefits from adoption of its model ecosystem even when inference is not hosted by Google. The release is evidence of developer availability, not independently demonstrated clinical effectiveness or a newly authorized medical device.",
+        "confidence": "HIGH: RELEASE AND DOCUMENTED DEPLOYMENT OPTIONS · UNVERIFIED: CLINICAL OUTCOMES",
+        "sources": [
+          [
+            "Google — December 3 MedGemma 2 release",
+            "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+          ],
+          [
+            "Google Developers — MedGemma model choices and limitations",
+            "https://developers.google.com/health-ai-developer-foundations/medgemma/"
+          ],
+          [
+            "Google AI Edge — local device deployment documentation",
+            "https://developers.google.com/edge/litert-lm/models/medgemma-2"
+          ]
+        ]
+      },
+      {
+        "label": "SOUTH AFRICA / DEC 1 / FINANCIAL AI GOVERNANCE",
+        "headline": "Financial regulators seek input on accountability, data quality and vendor concentration",
+        "fact": "On December 1 the Financial Sector Conduct Authority, Prudential Authority and South African Reserve Bank published a joint discussion paper. It seeks views on risk tiers, accountable officials, data quality and privacy, agentic model risk, and reliance on concentrated third-party AI suppliers. Submissions are due February 26, 2027. The authorities explicitly say the paper does not establish regulatory requirements, policy positions or supervisory expectations.",
+        "assessment": "The consultation recognizes that a common AI supplier could transmit correlated errors across otherwise competing institutions. Risk-based oversight could protect customers and financial stability, but disproportionate compliance costs could also favor large banks and technology providers. Neither outcome is established by a discussion paper. The next test is how regulators translate feedback into concrete, proportionate obligations.",
+        "confidence": "HIGH: PUBLISHED CONSULTATION · OPEN: FUTURE RULES",
+        "sources": [
+          [
+            "South African Reserve Bank — December 1 joint announcement",
+            "https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release"
+          ],
+          [
+            "South African Reserve Bank — discussion paper landing page",
+            "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-public-awareness/Financial-Sector-Awareness/2026/discussion-paper-ai-sa-finance"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Do not confuse a central bank's confidence in domestic financing with comparative proof, a vendor's offline deployment option with guaranteed privacy, or a regulator's consultation with enacted law. The assessments here are WirelessRumor editorial inferences, not independent model responses.",
+    "correction": "DATE AND SCOPE: The PBOC symposium took place December 3 and the official account was published December 4. MedGemma 2 was announced December 3; the South African consultation began December 1. The central bank's full linked announcement was not directly retrievable during review; the official listing and government-hosted report support the attributed account. No change to previous editorials or corrections.",
+    "sources": [
+      [
+        "PBOC — official December 4 meeting announcement listing",
+        "https://wzdig.pbc.gov.cn/search/pcRender?pageId=c177a85bd02b4114bebebd210809f691"
+      ],
+      [
+        "State Council Information Office — December 4 report of Pan's remarks",
+        "https://english.scio.gov.cn/m/pressroom/2026-12/04/content_118800276.html"
+      ],
+      [
+        "Google — December 3 MedGemma 2 release",
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      ],
+      [
+        "Google Developers — MedGemma model choices and limitations",
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/"
+      ],
+      [
+        "Google AI Edge — local device deployment documentation",
+        "https://developers.google.com/edge/litert-lm/models/medgemma-2"
+      ],
+      [
+        "South African Reserve Bank — December 1 joint announcement",
+        "https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release"
+      ],
+      [
+        "South African Reserve Bank — discussion paper landing page",
+        "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-public-awareness/Financial-Sector-Awareness/2026/discussion-paper-ai-sa-finance"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 3, 2026",
     "slug": "2026-12-03-deepseek-release-gates-chip-oversight-cryptography-provenance",
     "title": "DeepSeek defines frontier release gates; Nvidia faces new scrutiny; cryptography and provenance move into deployment.",
