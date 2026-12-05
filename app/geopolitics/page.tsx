@@ -85,6 +85,117 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 5, 2026",
+    "slug": "2026-12-05-un-technology-vote-california-ai-procurement-nvidia-records",
+    "title": "UN technology vote divides governments; California expands public-sector AI; Nvidia faces a records-preservation deadline.",
+    "overview": "Three developments show the practical tension between access to AI, accountable deployment and controls on sensitive technology.",
+    "developments": [
+      {
+        "label": "CHINA + UNITED NATIONS / DEC 3–4 / TECHNOLOGY ACCESS",
+        "headline": "UN vote exposes competing approaches to technology export controls",
+        "fact": "The UN Digital Library voting-data listing records 110 in favor, 53 against and 20 abstentions on December 3 for a China-sponsored peaceful-technology cooperation resolution. On December 4 Beijing time, China's foreign ministry welcomed adoption and used it to criticize technology export restrictions, explicitly invoking AI and the development gap. An October 30 joint explanation from the EU and aligned countries opposed the draft, arguing that nonproliferation controls facilitate trusted transfers rather than necessarily obstruct peaceful uses.",
+        "assessment": "The majority vote demonstrates support for the resolution, not agreement that every U.S. chip restriction is illegitimate. Beijing benefits from wider technology access and from framing restrictions as barriers to development; exporting governments have security and commercial incentives to control sensitive technology while retaining trusted markets. China also maintains its own technology export restrictions, as earlier WirelessRumor updates document. The vote does not itself amend national licensing rules. Whether restrictions are proportionate depends on the particular technology, risks and demonstrated effects.",
+        "confidence": "HIGH: VOTE LISTING AND OFFICIAL STATEMENTS · OPEN: POLICY EFFECTS",
+        "sources": [
+          [
+            "UN Digital Library — voting data listing, record 4134767, December 3",
+            "https://digitallibrary.un.org/collection/Voting%20Data?ln=fr"
+          ],
+          [
+            "China Ministry of Foreign Affairs — December 4 press conference",
+            "https://www.mfa.gov.cn/mfa_eng./xw/fyrbt/202612/t20261204_12073630.html"
+          ],
+          [
+            "EU delegation — October 30 explanation of vote",
+            "https://www.eeas.europa.eu/delegations/un-new-york/eu-explanation-vote-un-general-assembly-1st-committee-vote-ac181l69-promoting-international_en"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 1–4 / PUBLIC-SECTOR MODEL ACCESS",
+        "headline": "California expands AI procurement while revising mandatory risk assessments",
+        "fact": "California's Department of Technology announced December 1 that it had finalized a statewide OpenAI procurement agreement; OpenAI confirmed the arrangement December 4. Eligible state and local agencies can obtain ChatGPT Enterprise without a recurring per-user platform fee, with a 50% usage discount and no minimum purchase commitment. California describes a contractual no-training commitment for enterprise data. Its revised state-entity generative AI risk assessment framework took effect December 4, evaluating factors including data, decision-making, public safety, public interaction and technical scope, with higher-level sign-off for moderate and high risks. Assessments started under older forms have a transition through January 29, 2027.",
+        "assessment": "Discounted access can lower procurement barriers, including for smaller agencies, but actual spending, uptake and public-service outcomes remain unknown. OpenAI has a commercial incentive to establish durable government adoption; California seeks efficiencies and accountable use. No-training terms do not alone establish retention limits, safe handling of sensitive records, or appropriate human review. California has also offered Anthropic procurement access since July, so the new agreement should not be characterized as an exclusive statewide AI monopoly. The revised state-entity rules are not automatically universal local-government requirements.",
+        "confidence": "HIGH: CONTRACT ANNOUNCEMENTS AND EFFECTIVE STATE POLICY · UNVERIFIED: OUTCOMES",
+        "sources": [
+          [
+            "California Department of Technology — December 1 procurement announcement",
+            "https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/"
+          ],
+          [
+            "OpenAI — December 4 agreement announcement",
+            "https://openai.com/index/expanding-ai-access-california-government/"
+          ],
+          [
+            "California Department of Technology — Technology Letter 26-04",
+            "https://www.cdt.ca.gov/policy/technology-letters/technology-letter-26-04/"
+          ],
+          [
+            "California Department of Technology — July 8 Anthropic agreement",
+            "https://www.cdt.ca.gov/newsroom/2026/07/california-expands-ai-access-across-state-government-through-anthropic-partnership/"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 3 / SEMICONDUCTOR OVERSIGHT FOLLOW-UP",
+        "headline": "Senate chair sets Nvidia records-preservation deadline",
+        "fact": "In a signed December 3 letter following the Senate hearing covered in our December 3 editorial, Banking Committee Chairman Tim Scott instructed Nvidia to preserve relevant records dating back to January 1, 2023, including export licensing, customer screening, end-use checks, cloud partnerships and board materials. The letter asks for an immediate company-wide preservation hold and written confirmation by December 10, 2026.",
+        "assessment": "The letter is a new procedural step beyond the previously reported testimony. Preserving records may make conflicting corporate and congressional accounts easier to test; it does not prove diversion, misconduct or an enforcement violation. Nvidia has reputational and commercial incentives to demonstrate compliance; congressional officials have oversight responsibilities and political incentives to emphasize risks. The company's compliance with the preservation request and any subsequent findings remain unverified.",
+        "confidence": "HIGH: SIGNED LETTER · OPEN: COMPLIANCE AND INVESTIGATIVE OUTCOME",
+        "sources": [
+          [
+            "Senator Tim Scott — December 3 preservation announcement",
+            "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+          ],
+          [
+            "Senate Banking Committee chairman — signed December 3 letter (PDF)",
+            "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Treat diplomatic votes as evidence of stated positions, government and vendor procurement announcements as evidence of availability rather than outcomes, and oversight letters as evidence of process rather than guilt. These are WirelessRumor editorial inferences, not independent model responses.",
+    "correction": "DATE AND SCOPE: The UN voting-data listing dates the vote December 3; Beijing's December 4 statement refers to its local date. The individual UN voting record was not directly retrievable, so the tally is attributed to the official listing and no country-by-country vote is claimed. California announced the procurement agreement December 1 and OpenAI confirmed it December 4, when the revised state assessment policy took effect. The Nvidia preservation letter is dated December 3 and supplements that day's hearing coverage. Prior reporting and corrections are unchanged.",
+    "sources": [
+      [
+        "UN Digital Library — voting data listing, record 4134767, December 3",
+        "https://digitallibrary.un.org/collection/Voting%20Data?ln=fr"
+      ],
+      [
+        "China Ministry of Foreign Affairs — December 4 press conference",
+        "https://www.mfa.gov.cn/mfa_eng./xw/fyrbt/202612/t20261204_12073630.html"
+      ],
+      [
+        "EU delegation — October 30 explanation of vote",
+        "https://www.eeas.europa.eu/delegations/un-new-york/eu-explanation-vote-un-general-assembly-1st-committee-vote-ac181l69-promoting-international_en"
+      ],
+      [
+        "California Department of Technology — December 1 procurement announcement",
+        "https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/"
+      ],
+      [
+        "OpenAI — December 4 agreement announcement",
+        "https://openai.com/index/expanding-ai-access-california-government/"
+      ],
+      [
+        "California Department of Technology — Technology Letter 26-04",
+        "https://www.cdt.ca.gov/policy/technology-letters/technology-letter-26-04/"
+      ],
+      [
+        "California Department of Technology — July 8 Anthropic agreement",
+        "https://www.cdt.ca.gov/newsroom/2026/07/california-expands-ai-access-across-state-government-through-anthropic-partnership/"
+      ],
+      [
+        "Senator Tim Scott — December 3 preservation announcement",
+        "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+      ],
+      [
+        "Senate Banking Committee chairman — signed December 3 letter (PDF)",
+        "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 4, 2026",
     "slug": "2026-12-04-ai-financing-local-health-models-financial-governance",
     "title": "China signals more AI financing support; local medical models and financial-sector governance test the limits of adoption.",
