@@ -85,6 +85,109 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 6, 2026",
+    "slug": "2026-12-06-cryptography-disclosure-asean-chip-response-dumfries-principles",
+    "title": "AI labs clarify cryptographic discoveries; Southeast Asia responds to chip controls; Britain convenes human-centered AI principles.",
+    "overview": "Three developments sharpen the distinction between demonstrated or disclosed capabilities, actual restrictions and voluntary governance commitments.",
+    "developments": [
+      {
+        "label": "UNITED STATES / DEC 5 / FRONTIER CAPABILITY AND DATA SECURITY",
+        "headline": "OpenAI and Anthropic identify the labs behind cryptographic disclosures",
+        "fact": "In a joint statement dated December 5, the two developers say their separate tests of unreleased models uncovered previously existing mathematical weaknesses in some internet cryptography. They say they notified the U.S. government, withheld technical details, tightened model access and plan to complete their own post-quantum migrations in the first half of 2027, with critical systems earlier. NIST stated on December 3 that it remains confident in its post-quantum standards and intends to accelerate retirement of vulnerable older standards.",
+        "assessment": "This materially clarifies the unnamed discoveries behind NSA's December 2 warning, covered in our December 3 update. The claim of separate discoveries comes from the companies themselves; neither the affected algorithms nor reproducible evidence has been publicly provided in the statement. The companies have incentives both to limit misuse and to demonstrate frontier capabilities and influence release policy. Government agencies seek resilience, but their public advice does not establish the scale or immediacy of exploitable weaknesses. There is no public basis here for declaring all conventional encryption broken or attributing equivalent capabilities to any Chinese lab. The practical priority is standards-based migration rather than speculative claims of a universal compromise.",
+        "confidence": "HIGH: JOINT DISCLOSURE AND NIST STATEMENT · UNVERIFIED: TECHNICAL SCOPE AND MIGRATION OUTCOMES",
+        "sources": [
+          [
+            "OpenAI — December 5 joint cryptography statement",
+            "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          ],
+          [
+            "Anthropic — same December 5 joint statement (not independent corroboration)",
+            "https://www.anthropic.com/news/joint-statement-cryptography"
+          ],
+          [
+            "NIST — December 3 assessment",
+            "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+          ],
+          [
+            "NSA — December 2 original advisory announcement",
+            "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          ]
+        ]
+      },
+      {
+        "label": "MALAYSIA + SINGAPORE / DEC 5–6 / SEMICONDUCTOR ACCESS",
+        "headline": "Regional leaders coordinate responses to U.S. chip restrictions",
+        "fact": "At the December 5 bilateral retreat, Singapore Prime Minister Lawrence Wong confirmed that the leaders discussed chip restrictions and tariffs; both countries will continue separate engagements with Washington while strengthening economic cooperation. On December 6, Malaysian Prime Minister Anwar Ibrahim said he had asked two ministers to consult chipmakers and assess potential impacts, and described ongoing discussions with ASEAN leaders, according to direct remarks reported by Malaysia's national news agency Bernama. The November U.S. rule introduced licensing requirements for advanced chips destined for five countries including Malaysia and Singapore, with a qualified exception for U.S.-headquartered firms.",
+        "assessment": "This is a new regional response to the restrictions already covered, not a new American rule. Washington seeks to prevent diversion to restricted end users; Southeast Asian governments seek continued legitimate access, jobs and investment without being forced to choose a single commercial bloc. Their assurances and warnings are not measured economic outcomes. Neither a new exemption nor a binding ASEAN-wide response has been announced in these sources. Wong also explicitly distinguished the existing Johor-Singapore economic-zone strategy from a reaction to the chip restrictions.",
+        "confidence": "HIGH: OFFICIAL SINGAPORE TRANSCRIPT · ATTRIBUTED: MALAYSIAN REMARKS · OPEN: ECONOMIC EFFECTS",
+        "sources": [
+          [
+            "Singapore PMO — December 5 joint press conference Q&A",
+            "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-q-a-segment-of-the-13th-malaysia-singapore-leaders-retreat-joint-press-conference-with-malaysia-pm-dato-seri-anwar-ibrahim/"
+          ],
+          [
+            "Bernama — December 6 direct remarks by Anwar",
+            "https://web26.bernama.com/en/general/news.php?id=2644440"
+          ],
+          [
+            "Singapore MDDI and MTI — November 16 rule response",
+            "https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED KINGDOM / DEC 4 / AI GOVERNANCE AND CORPORATE MESSAGING",
+        "headline": "Dumfries House Principles articulate human-centered AI goals",
+        "fact": "On December 4 the Ditchley Foundation announced the Dumfries House Principles at a Buckingham Palace reception, following discussions initiated in September. The organizer describes a framework emphasizing human accountability, caution in frontier development, societal and environmental benefits and fair distribution of costs and gains. Participants included representatives of major AI developers and government, academic and civil-society voices. Ditchley expressly says the initiative is not intended to prescribe a regulatory system.",
+        "assessment": "The initiative is distinct from the proposed intergovernmental Manchester Compact reported on December 1. A shared statement can support cooperation, but participation does not establish implementation or agreement on enforceable release gates. Developers may favor voluntary frameworks to preserve flexibility; public institutions and civil society may seek demonstrable accountability. Evaluate subsequent actions, independent testing and concrete commitments rather than treating the prestige of a convening as proof of safety.",
+        "confidence": "HIGH: ORGANIZER ANNOUNCEMENT · OPEN: IMPLEMENTATION AND ENFORCEABILITY",
+        "sources": [
+          [
+            "Ditchley Foundation — December 4 launch announcement",
+            "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Apply the same standard to corporate safety assurances and state security narratives: distinguish stated objectives, verified measures and measured results. These assessments are WirelessRumor editorial inferences, not independent model outputs.",
+    "correction": "SCOPE AND DATES: The December 5 cryptography disclosure is new information about the December 2 advisory, not a second incident. The two lab publications reproduce one joint statement. The December 5 Singapore transcript is primary; the December 6 Malaysian account is attributed direct remarks reported by Bernama. The Ditchley announcement is dated December 4; its linked full principles document was not readable during review, so the description is limited to the organizer's announcement. Earlier reporting and corrections remain unchanged.",
+    "sources": [
+      [
+        "OpenAI — December 5 joint cryptography statement",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      ],
+      [
+        "Anthropic — same December 5 joint statement (not independent corroboration)",
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      [
+        "NIST — December 3 assessment",
+        "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+      ],
+      [
+        "NSA — December 2 original advisory announcement",
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      ],
+      [
+        "Singapore PMO — December 5 joint press conference Q&A",
+        "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-q-a-segment-of-the-13th-malaysia-singapore-leaders-retreat-joint-press-conference-with-malaysia-pm-dato-seri-anwar-ibrahim/"
+      ],
+      [
+        "Bernama — December 6 direct remarks by Anwar",
+        "https://web26.bernama.com/en/general/news.php?id=2644440"
+      ],
+      [
+        "Singapore MDDI and MTI — November 16 rule response",
+        "https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/"
+      ],
+      [
+        "Ditchley Foundation — December 4 launch announcement",
+        "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 5, 2026",
     "slug": "2026-12-05-un-technology-vote-california-ai-procurement-nvidia-records",
     "title": "UN technology vote divides governments; California expands public-sector AI; Nvidia faces a records-preservation deadline.",
