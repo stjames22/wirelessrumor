@@ -85,6 +85,101 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 7, 2026",
+    "slug": "2026-12-07-outbound-capital-taiwan-chip-review-ai-crisis-channels",
+    "title": "U.S. AI investment proposal reaches deadline; Taiwan chip reviews deepen; Britain urges AI crisis channels with China.",
+    "overview": "Capital restrictions, supply-chain enforcement and international safety coordination illustrate different approaches to controlling AI risk and access.",
+    "developments": [
+      {
+        "label": "UNITED STATES / DEC 7 / OUTBOUND INVESTMENT",
+        "headline": "Treasury's broader AI investment proposal reaches its comment deadline",
+        "fact": "December 7 is the scheduled deadline for comments on Treasury's October 26 proposed implementing regulations under the COINS Act. The proposal would classify development of any AI system meeting its broad definition of a super intelligence (SI) system as prohibited technology for covered outbound investment transactions. Treasury cites improvements from algorithms, post-training and inference as reasons to move away from training-compute thresholds. The existing program identifies China, including Hong Kong and Macau, as a country of concern.",
+        "assessment": "This would extend financial restrictions beyond frontier models to a much broader set of AI development activities. The regulatory term SI is not proof of actual superhuman intelligence. Washington seeks to limit transfers of capital and associated expertise; investors and ordinary commercial developers may face wider restrictions and compliance costs, while Chinese developers could seek other financing. The proposal includes exceptions and a national-interest exemption process. The deadline is not an effective date, and the final scope and economic impact remain uncertain.",
+        "confidence": "HIGH: OFFICIAL PROPOSAL AND DEADLINE · OPEN: FINAL RULE AND EFFECTS",
+        "sources": [
+          [
+            "Federal Register — October 26 proposed rule, December 7 comment deadline",
+            "https://www.federalregister.gov/d/2026-21786"
+          ],
+          [
+            "Treasury — October 22 announcement",
+            "https://home.treasury.gov/news/press-releases/sb0667/"
+          ],
+          [
+            "Treasury — outbound investment program and country scope",
+            "https://home.treasury.gov/policy-issues/international/outbound-investment-program/"
+          ]
+        ]
+      },
+      {
+        "label": "TAIWAN + UNITED STATES / DEC 4–7 / CHIP SUPPLY CHAIN",
+        "headline": "Nvidia discloses Taiwan shipment review; Taiwan confirms cooperation on diversion cases",
+        "fact": "In its December 4 late quarterly filing notice, Nvidia disclosed that it is reviewing certain controlled-product shipments in Taiwan for U.S. regulatory compliance and potential accounting implications. It also said earlier conclusions about certain internal and disclosure controls should no longer be relied upon. On December 6 Taiwan's economy ministry said it was cooperating with U.S. authorities on suspected third-country diversion of advanced AI servers to China, that several cases had reached judicial investigation, and that wider export controls were being considered, as reported by CNA and Reuters.",
+        "assessment": "This adds concrete company disclosure and a regional enforcement response to the earlier congressional scrutiny. The SEC filing is Nvidia's own account, not an SEC determination of compliance or wrongdoing. It does not establish a blanket halt to Taiwan shipments. Washington and Taipei seek credible enforcement, while suppliers seek predictable legitimate trade and protection of commercial information. Investigation outcomes, the shipment volume affected and any new Taiwanese controls are not established.",
+        "confidence": "HIGH: COMPANY FILING · ATTRIBUTED: MINISTRY REMARKS · OPEN: INVESTIGATION OUTCOMES",
+        "sources": [
+          [
+            "SEC — Nvidia December 4 Form NT 10-Q",
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+          ],
+          [
+            "CNA — December 6 ministry statement, Chinese-language report",
+            "https://www.cna.com.tw/news/afe/202612060178.aspx"
+          ],
+          [
+            "Reuters — December 7 report on Taiwan ministry statement",
+            "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED KINGDOM + CHINA / DEC 5 / AI CRISIS GOVERNANCE",
+        "headline": "MI6 chief calls for AI crisis channels with China and pre-release testing",
+        "fact": "Speaking at the Doha Forum on December 5, the UK's intelligence chief proposed crisis communication channels, incident reporting and evaluation cooperation with China. She called for independent pre-release access for evaluators, including for open-weight models, and accountable human control in high-consequence uses. She also said MI6 already uses AI to identify and disrupt threats; operational performance was not disclosed.",
+        "assessment": "The proposal complements, but is distinct from, the voluntary Dumfries House Principles covered yesterday. The UK seeks both security resilience and international cooperation; China and other developers may seek reciprocal treatment, protection of sensitive research and continued access to technology. Independent assessment could improve accountability, but its value depends on meaningful access and transparent limits. No Chinese acceptance, operational hotline or binding agreement was demonstrated by the speech. Claims of operational success and impending capability gains are attributed to the speaker, not independently verified.",
+        "confidence": "HIGH: OFFICIAL SPEECH · OPEN: RECIPROCITY, IMPLEMENTATION AND CAPABILITY CLAIMS",
+        "sources": [
+          [
+            "UK government — December 5 Doha Forum transcript",
+            "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Distinguish the government's policy objectives, corporate compliance disclosures and actual enforcement outcomes. The competing incentives are editorial analysis, not independent model outputs or proof of any party's private motives.",
+    "correction": "DATES AND SCOPE: The Treasury proposal was published October 26; December 7 is its comment deadline, not a new prohibition. Nvidia filed December 4; Taiwan's December 6 statement is attributed via CNA and Reuters, not a separately retrieved ministry release. The UK speech was delivered December 5, not December 7. No claim of a completed hotline, blanket shipment suspension or adjudicated violation is made. All earlier editorials and corrections are preserved.",
+    "sources": [
+      [
+        "Federal Register — October 26 proposed rule, December 7 comment deadline",
+        "https://www.federalregister.gov/d/2026-21786"
+      ],
+      [
+        "Treasury — October 22 announcement",
+        "https://home.treasury.gov/news/press-releases/sb0667/"
+      ],
+      [
+        "Treasury — outbound investment program and country scope",
+        "https://home.treasury.gov/policy-issues/international/outbound-investment-program/"
+      ],
+      [
+        "SEC — Nvidia December 4 Form NT 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      ],
+      [
+        "CNA — December 6 ministry statement, Chinese-language report",
+        "https://www.cna.com.tw/news/afe/202612060178.aspx"
+      ],
+      [
+        "Reuters — December 7 report on Taiwan ministry statement",
+        "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/"
+      ],
+      [
+        "UK government — December 5 Doha Forum transcript",
+        "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 6, 2026",
     "slug": "2026-12-06-cryptography-disclosure-asean-chip-response-dumfries-principles",
     "title": "AI labs clarify cryptographic discoveries; Southeast Asia responds to chip controls; Britain convenes human-centered AI principles.",
