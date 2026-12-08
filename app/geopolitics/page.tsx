@@ -85,6 +85,77 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 8, 2026",
+    "slug": "2026-12-08-frontier-pause-agent-privacy-british-compute",
+    "title": "U.S. senator proposes frontier pause; Ireland challenges agent training on private messages; Britain backs domestic AI hardware.",
+    "overview": "Competing approaches to AI governance are becoming more concrete: proposed limits on capability growth, regulator-negotiated limits on data reuse, and state purchasing to expand computing capacity.",
+    "developments": [
+      {
+        "label": "UNITED STATES + CHINA / DEC 7 / FRONTIER POLICY",
+        "headline": "Senator Slotkin calls for three AI pauses and congressional oversight",
+        "fact": "On December 7 Senator Elissa Slotkin (D-MI) released a policy plan calling for pauses in frontier model development and recursive self-improvement, data-center expansion pending state safeguards, and sales of the highest-capacity chips to China. She also proposed an AI bill of rights and a bipartisan joint congressional committee with legislative authority.",
+        "assessment": "This is a political proposal, not a binding moratorium or a committee already established. Safety advocates seek time to evaluate capabilities and protect the public; developers and infrastructure operators have incentives to preserve investment and market access. Restrictions may favor established firms with existing computing capacity, depending on their design. China's participation is not established, and the effects of a unilateral pause on safety and competition remain uncertain.",
+        "confidence": "HIGH: OFFICIAL POLICY PROPOSAL · OPEN: LEGISLATIVE SUPPORT AND EFFECTS",
+        "sources": [
+          [
+            "Senator Slotkin — December 7 AI policy plan",
+            "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"
+          ]
+        ]
+      },
+      {
+        "label": "IRELAND + EUROPEAN UNION / DEC 4 / AGENT DATA GOVERNANCE",
+        "headline": "Irish regulator secures commitments against AI training on private communications",
+        "fact": "Ireland's Data Protection Commission said December 4 that several technology companies had initially intended to train AI models on private messaging data obtained through connected agents or personalized tools. The regulator says it obtained commitments not to do so, and commitments from several companies against training on sensitive special-category data. It considers training on private communications incompatible with GDPR and says monitoring and engagement continue.",
+        "assessment": "An agent's permission to retrieve messages for a requested task is distinct from permission to repurpose those messages for training. Correspondents who never activated the agent can also be affected. Providers may seek richer personalization and training data; users and regulators seek purpose limitation and privacy. The statement does not identify the firms or independently demonstrate compliance. It does not ban all agent access to communications or settle every question about retention, inference or other uses.",
+        "confidence": "HIGH: REGULATOR STATEMENT · OPEN: COMPANY IDENTITIES AND IMPLEMENTATION",
+        "sources": [
+          [
+            "Ireland Data Protection Commission — December 4 statement on AI agents and training",
+            "https://dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED KINGDOM / DEC 6–8 / COMPUTE INDUSTRIAL POLICY",
+        "headline": "Britain uses early public procurement to support domestic AI hardware",
+        "fact": "The UK announced £146.8 million in early-purchase contracts for Fractile, OLIX and Lumai on December 6, published December 7. On December 8 the government reported more than £300 million in hardware-related investment over six months, as part of its £1.1 billion public-private AI Hardware Plan. The December 8 report also describes a £25 million inference testing lab and £9.8 million foundry at Durham University, with domestic hardware intended for national research computing.",
+        "assessment": "State procurement can give emerging chip suppliers a reference customer and testing environment, potentially diversifying supply beyond incumbent accelerators. The government seeks industrial jobs and reduced dependence on overseas technology; recipients seek commercial validation and financing. The £146.8 million procurement is included in the broader progress report, not an additional £146.8 million on top of it. Announced contracts, projected employment and reported test workloads are not proof of delivered competitive systems, cost advantages or semiconductor self-sufficiency.",
+        "confidence": "HIGH: GOVERNMENT ANNOUNCEMENTS · OPEN: DELIVERY, PERFORMANCE AND JOB OUTCOMES",
+        "sources": [
+          [
+            "UK government — December 7 release on hardware procurement announced December 6",
+            "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future"
+          ],
+          [
+            "UK government — December 8 hardware plan progress report",
+            "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware"
+          ]
+        ]
+      }
+    ],
+    "messaging": "The U.S. proposal, the Irish regulator's privacy commitments and Britain's procurement program illustrate different institutional incentives. Restriction and investment can coexist within a broader strategy; none of the announcements demonstrates an independently measured safety or competitive advantage. These assessments are WirelessRumor editorial analysis, not simulated responses attributed to independent models.",
+    "correction": "DATE AND SCOPE: The Irish statement was issued December 4 and is included here as previously uncovered material. The Slotkin plan was announced December 7; no enacted pause is asserted. UK procurement was announced December 6, published December 7 and included in the December 8 progress report; the amounts are not additive. No company names are inferred from the Irish statement. Earlier reporting and corrections remain unchanged.",
+    "sources": [
+      [
+        "Senator Slotkin — December 7 AI policy plan",
+        "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"
+      ],
+      [
+        "Ireland Data Protection Commission — December 4 statement on AI agents and training",
+        "https://dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training"
+      ],
+      [
+        "UK government — December 7 release on hardware procurement announced December 6",
+        "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future"
+      ],
+      [
+        "UK government — December 8 hardware plan progress report",
+        "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 7, 2026",
     "slug": "2026-12-07-outbound-capital-taiwan-chip-review-ai-crisis-channels",
     "title": "U.S. AI investment proposal reaches deadline; Taiwan chip reviews deepen; Britain urges AI crisis channels with China.",
