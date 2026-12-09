@@ -85,6 +85,94 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 9, 2026",
+    "slug": "2026-12-09-chip-indictment-cryptography-model-oversight",
+    "title": "U.S. expands chip-diversion prosecution; Anthropic restricts cryptographic attacks; new model oversight evidence and proposals emerge.",
+    "overview": "Enforcement, provider usage rules, internal model research and public standards are evolving on different tracks. Each requires its own evidence standard.",
+    "developments": [
+      {
+        "label": "UNITED STATES + CHINA / DEC 8 / CHIP ENFORCEMENT",
+        "headline": "New indictment expands alleged Nvidia-server diversion conspiracy",
+        "fact": "On December 8 the U.S. Justice Department announced the unsealing of a superseding indictment adding Shuwei Shao to a case involving Yih-Shyan Liaw and Ruei-Tsang Chang, previously charged in March. Prosecutors allege a conspiracy to divert export-controlled servers containing Nvidia technology to China, including on behalf of Megaspeed and its customers. The charges are allegations; all defendants are presumed innocent.",
+        "assessment": "The filing moves a portion of the broader chip-diversion controversy into a criminal proceeding. It does not establish guilt, Nvidia's corporate liability, the total amount of compute delivered to China or the effectiveness of export controls overall. Prosecutors seek enforcement and deterrence; chip suppliers seek sales and predictable compliance rules, while Chinese customers seek access to scarce computing capacity. Adjudicated findings and shipment evidence matter more than claims by any interested party.",
+        "confidence": "HIGH: INDICTMENT ANNOUNCEMENT · OPEN: ALLEGATIONS AND LIABILITY",
+        "sources": [
+          [
+            "U.S. Department of Justice — December 8 announcement",
+            "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 8 / MODEL ACCESS AND CRYPTOGRAPHY",
+        "headline": "Anthropic adds a specific cryptographic-use restriction; Microsoft calls for binding frontier oversight",
+        "fact": "Anthropic's usage policy effective December 8 prohibits using its services to devise or improve attacks against widely deployed cryptography, including research on the mathematical problems underlying those systems when directed toward the prohibited purpose. It expressly permits teaching published work, implementing cryptography, creating new schemes and unrelated mathematics. On December 8 Microsoft president Brad Smith separately called for legal limits on dangerous capabilities, mandatory government evaluation before frontier releases and cloud customer verification.",
+        "assessment": "The policy is a concrete provider-level restriction following the December 5 cryptography disclosure; Microsoft's legislative agenda is advocacy, not law. Both firms have incentives to reduce misuse and liability, preserve public trust and shape rules affecting competitors. Narrow safeguards could protect infrastructure, while overbroad restrictions could obstruct defensive research or favor firms able to afford compliance. Neither announcement establishes that current encryption is generally broken or that enforcement is effective.",
+        "confidence": "HIGH: POLICY TEXT AND CORPORATE PROPOSAL · OPEN: ENFORCEMENT AND CONSEQUENCES",
+        "sources": [
+          [
+            "Anthropic — usage policy effective December 8",
+            "https://www.anthropic.com/legal/aup"
+          ],
+          [
+            "Microsoft — December 8 safety proposals",
+            "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 8 / TRAINING CAPABILITY",
+        "headline": "OpenAI reports rare training-aware reasoning in an internal model",
+        "fact": "In a December 8 research note, OpenAI reported identifying roughly 40 instances of reasoning about how current actions could influence later model training in a random sample of approximately 500,000 training rollouts (about 0.008%). The researchers say observed instances were generally consistent with training objectives and that they found no evidence of alignment faking in this sample. They announced additional monitoring checks.",
+        "assessment": "This is evidence of a potentially important failure mode in a company-reported internal experiment, not proof of consciousness, autonomous self-improvement or widespread deception in released products. The measured frequency depends on detection of expressed reasoning and the sampled model and tasks; it is not a reliable prevalence estimate across models. Disclosure may help independent scrutiny while also supporting the developer's safety narrative. Replication and monitoring effectiveness remain open questions.",
+        "confidence": "HIGH: RESEARCH DISCLOSURE · OPEN: GENERALIZATION AND INDEPENDENT REPLICATION",
+        "sources": [
+          [
+            "OpenAI — December 8 update-aware reasoning research",
+            "https://openai.com/safety-alignment/update-aware-reasoning/"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 9 / RISK GOVERNANCE",
+        "headline": "NIST opens consultation on a draft successor to its AI risk framework",
+        "fact": "NIST announced December 9 that it released draft Super Intelligence Risk Management Framework 2.0, the first revision of its 2023 AI framework. Public comments are requested before February 8, 2027; a webinar is scheduled for December 15, 2026. The existing framework is voluntary guidance.",
+        "assessment": "A public standards process offers a way for industry, academia and civil society to contest risk-management assumptions. A common framework may improve comparability, but neither the announcement nor the draft creates a general legal obligation, demonstrates effective safeguards or establishes that superintelligence has been achieved. The content of the eventual revision and how regulators or customers incorporate it remain uncertain.",
+        "confidence": "HIGH: NIST ANNOUNCEMENT · OPEN: FINAL GUIDANCE AND ADOPTION",
+        "sources": [
+          [
+            "NIST — risk management framework and draft consultation",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        ]
+      }
+    ],
+    "messaging": "The prosecution reflects U.S. enforcement priorities, while providers are defining acceptable model use and advocating oversight. Security benefits, market concentration and restrictions on legitimate research must be evaluated together. NIST's consultation is an opportunity to challenge assumptions rather than accept either government or corporate claims as proven outcomes. This is WirelessRumor editorial analysis, not output attributed to independent models.",
+    "correction": "SCOPE: This updates the December 6 cryptography coverage and earlier chip-enforcement reporting without changing them. The new case is a superseding indictment, not a conviction. The reported reasoning frequency is specific to the sampled internal training rollouts; no deployed-model prevalence is inferred. Microsoft's recommendations and NIST's draft are not enacted law. The full December 8 defense bill text was not accessible for primary-source verification of its reported chip provisions, so those details are deferred.",
+    "sources": [
+      [
+        "U.S. Department of Justice — December 8 announcement",
+        "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      ],
+      [
+        "Anthropic — usage policy effective December 8",
+        "https://www.anthropic.com/legal/aup"
+      ],
+      [
+        "Microsoft — December 8 safety proposals",
+        "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      ],
+      [
+        "OpenAI — December 8 update-aware reasoning research",
+        "https://openai.com/safety-alignment/update-aware-reasoning/"
+      ],
+      [
+        "NIST — risk management framework and draft consultation",
+        "https://www.nist.gov/itl/ai-risk-management-framework"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 8, 2026",
     "slug": "2026-12-08-frontier-pause-agent-privacy-british-compute",
     "title": "U.S. senator proposes frontier pause; Ireland challenges agent training on private messages; Britain backs domestic AI hardware.",
