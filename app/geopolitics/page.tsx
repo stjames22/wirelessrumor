@@ -85,6 +85,77 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 10, 2026",
+    "slug": "2026-12-10-remote-compute-bill-nvidia-filing-enterprise-agents",
+    "title": "U.S. defense bill targets remote AI compute; Nvidia details control weaknesses; Google broadens enterprise agent access.",
+    "overview": "New legislative text, a regulatory filing and a commercial rollout illuminate three different layers of control: access to chips, accountability at suppliers and control of the workplace agent platform.",
+    "developments": [
+      {
+        "label": "UNITED STATES + CHINA / DEC 9–10 / COMPUTE POLICY",
+        "headline": "House defense bill would extend chip licensing to network-based access",
+        "fact": "The introduced text of H.R. 11244, section 10321, would require individual export licenses for specified chips destined for entities linked to countries of concern, with congressional notice at least 15 days before certain approvals. It would bar specified restricted-chip exports and direct Commerce to issue final rules within 60 days of enactment for covered compute access, including through cloud services, above a threshold to be determined. The House Clerk records debate on the procedural resolution on December 10; enactment has not been verified.",
+        "assessment": "The bill would move the control perimeter toward access to computing capability, rather than only physical shipments. Security advocates seek to limit diversion and strengthen congressional review; chipmakers and cloud providers seek predictable rules and international revenue, while Chinese developers seek reliable compute. The threshold and implementation would determine practical reach; tighter rules may also increase incentives for domestic Chinese substitutes. This text is a proposal, not a new effective license requirement.",
+        "confidence": "HIGH: INTRODUCED TEXT · OPEN: PASSAGE, FINAL LANGUAGE AND IMPLEMENTATION",
+        "sources": [
+          [
+            "GovInfo — H.R. 11244, section 10321, introduced text",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+          ],
+          [
+            "House Clerk — December 10 floor activity",
+            "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 9 / CORPORATE ACCOUNTABILITY",
+        "headline": "Nvidia files delayed quarterly report and details governance risks",
+        "fact": "Nvidia filed its Form 10-Q on December 9. It reports ineffective disclosure controls as of October 25, material weaknesses in financial-reporting controls, and ongoing inquiries by authorities including the SEC and the Departments of Justice and Commerce. Management says additional procedures support the accuracy of the reported financial statements and that the weaknesses did not cause a misstatement in the identified periods. The filing lists further congressional testimony scheduled for December 10.",
+        "assessment": "The full report adds detail to the December 4 delayed-filing notice covered here on December 7. A legally required disclosure is important evidence of what management acknowledges, but is not an independent finding on export-control violations. Regulators seek accountability, management seeks to restore confidence, and investors need reliable information. The company says remediation timing is uncertain; neither compliance nor wrongdoing is conclusively established by this filing.",
+        "confidence": "HIGH: FILING AND DISCLOSED CONTROL WEAKNESSES · OPEN: INVESTIGATION AND REMEDIATION",
+        "sources": [
+          [
+            "SEC — Nvidia December 9 quarterly report",
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES + GLOBAL / DEC 9 / MODEL ACCESS AND DATA GOVERNANCE",
+        "headline": "Google begins wider Gemini agent rollout with rival models and scoped agent identities",
+        "fact": "Google Cloud announced a global rollout of its workplace agent on December 9, including administrator-enabled access to Anthropic Claude Opus 5.5 and Sonnet 5.5. It plans an OpenAI model preview the following week. Specialized personal and team agents are in preview; Google says team agents receive distinct identities with explicitly granted access. Google also describes audit logging, approval gates and a commitment not to train its foundation models on enterprise prompts or data.",
+        "assessment": "Model choice can reduce dependence on a single model vendor while increasing reliance on the orchestration and identity platform. Google has incentives to capture enterprise workflows even when rival models are selected; customers want competition, portability and reliable permission boundaries. Company security assurances and selected customer anecdotes are not independent tests. Administrators still need to verify connector scopes, retention, third-party terms and approval behavior; a rollout announcement does not establish universal availability or measured productivity gains.",
+        "confidence": "HIGH: ROLLOUT ANNOUNCEMENT · OPEN: ACCESS BY TENANT, SECURITY AND OUTCOMES",
+        "sources": [
+          [
+            "Google Cloud — December 9 Gemini agent rollout",
+            "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Congressional security claims and corporate compliance and interoperability claims deserve the same evidentiary discipline. The editorial inference is that access governance is becoming a competitive layer in its own right, not that any one jurisdiction or platform has solved it. This is WirelessRumor editorial analysis, not independent model output.",
+    "correction": "REFINEMENT: The December 9 entry deferred defense-bill details pending primary text; the introduced House text is now available. The bill is not treated as enacted law. The Nvidia filing supplements, rather than replaces, December 7 coverage. Google preview features and announced future model access are distinguished from currently available functionality. Prior reporting is unchanged.",
+    "sources": [
+      [
+        "GovInfo — H.R. 11244, section 10321, introduced text",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+      ],
+      [
+        "House Clerk — December 10 floor activity",
+        "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+      ],
+      [
+        "SEC — Nvidia December 9 quarterly report",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      [
+        "Google Cloud — December 9 Gemini agent rollout",
+        "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 9, 2026",
     "slug": "2026-12-09-chip-indictment-cryptography-model-oversight",
     "title": "U.S. expands chip-diversion prosecution; Anthropic restricts cryptographic attacks; new model oversight evidence and proposals emerge.",
