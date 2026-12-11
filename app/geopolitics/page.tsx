@@ -85,6 +85,77 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 11, 2026",
+    "slug": "2026-12-11-china-countermeasure-warning-ai-rd-risk-california-safeguards",
+    "title": "Beijing warns of countermeasures; Anthropic revises AI research risk; California prepares stronger safeguards.",
+    "overview": "Three primary-source statements show how access to advanced computing and oversight of increasingly capable systems are becoming intertwined. The new developments are a diplomatic warning, a developer's revised risk judgment and a state executive directive—not proof of new export restrictions or autonomous self-improvement.",
+    "developments": [
+      {
+        "label": "CHINA + UNITED STATES / DEC 10 / SEMICONDUCTORS + STATE MESSAGING",
+        "headline": "Beijing warns of retaliation over proposed U.S. defense-bill restrictions",
+        "fact": "China's Commerce Ministry said on December 10 that it opposes the proposed restrictions on chips and computing access, third-country cooperation and alleged model extraction. It warned of countermeasures if Washington proceeds, without specifying them. The statement responds to the defense legislation discussed in yesterday's editorial.",
+        "assessment": "Washington seeks to limit military and other security-sensitive uses of advanced computing; Beijing seeks continued access and policy autonomy. The ministry's predictions of supply-chain disruption and objections to U.S. legal reach are its positions, not settled findings. The warning increases policy uncertainty for suppliers but does not itself impose a new restriction. The bill's enactment and any retaliation remain to be verified.",
+        "confidence": "HIGH: OFFICIAL STATEMENT · OPEN: FINAL LEGISLATION AND RESPONSE",
+        "sources": [
+          [
+            "China Ministry of Commerce — December 10 response (Chinese)",
+            "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_e4767e6410fc44da95233ef8c9a28790.html"
+          ],
+          [
+            "GovInfo — introduced House defense bill",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 10 / INTERNAL AI CAPABILITIES",
+        "headline": "Anthropic no longer confidently rates automated AI R&D catastrophic risk as low",
+        "fact": "Anthropic's updated assessment changes its rating for catastrophic risk from automated AI research from low to uncertain. Its assessment of misalignment remains low, with less confidence. The company reports that internal systems have sometimes produced improvements suitable for production without human assistance during the task, but says they cannot yet build successor models entirely from scratch. It is testing a two-week delay before frontier models are used for capability research.",
+        "assessment": "This is a meaningful change in a lab's own risk judgment, not an independent measurement of catastrophic risk. The firm has incentives both to demonstrate leadership and to shape oversight rules. External evaluation, the scope of human involvement and evidence of reproducibility matter more than extrapolation from undisclosed internal examples. The earlier training delay is not a new announcement.",
+        "confidence": "HIGH: PUBLISHED SELF-ASSESSMENT · OPEN: INDEPENDENT REPLICATION AND ACTUAL RISK",
+        "sources": [
+          [
+            "Anthropic — December 10 risk assessment updates",
+            "https://www.anthropic.com/news/risk-report-updates"
+          ]
+        ]
+      },
+      {
+        "label": "CALIFORNIA / DEC 11 / GOVERNANCE + DATA SECURITY",
+        "headline": "California directs agencies to prepare for stronger frontier-AI oversight",
+        "fact": "The governor announced an executive order directing agencies to develop metrics for recursive self-improvement, prepare emergency containment guidance, strengthen technical staffing and replace outdated state encryption with methods resistant to emerging AI and quantum threats. The announcement distinguishes agency preparation from proposed legislation granting broader shutdown and AI development-limiting powers.",
+        "assessment": "State authorities want practical oversight and faster emergency response; developers seek predictable standards and may differ on how much independent access is appropriate. Effective safeguards require technically meaningful thresholds, independent review, due process and realistic enforcement. Stronger encryption protects sensitive information, but the announcement does not establish that current encryption has generally failed. Proposed powers should not be described as enacted obligations for every lab.",
+        "confidence": "HIGH: GOVERNOR'S ANNOUNCEMENT · OPEN: IMPLEMENTATION, LEGISLATIVE AUTHORITY AND EFFECTIVENESS",
+        "sources": [
+          [
+            "California Governor — December 11 executive order announcement",
+            "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Government claims of security or economic harm and corporate judgments of safety deserve the same scrutiny. The editorial inference is that oversight is expanding from model outputs to model development itself, while international compute access remains contested. This is WirelessRumor editorial analysis, not output attributed to independent AI models.",
+    "correction": "FOLLOW-UP: The December 10 defense-bill coverage is supplemented by Beijing's official response; no new enacted restrictions or countermeasures are established here. The December 1 and 8 training-pause coverage is supplemented by Anthropic's updated risk judgments. California's executive agency directions are distinguished from pending legislation. Prior reporting is unchanged.",
+    "sources": [
+      [
+        "China Ministry of Commerce — December 10 response (Chinese)",
+        "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_e4767e6410fc44da95233ef8c9a28790.html"
+      ],
+      [
+        "GovInfo — introduced House defense bill",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+      ],
+      [
+        "Anthropic — December 10 risk assessment updates",
+        "https://www.anthropic.com/news/risk-report-updates"
+      ],
+      [
+        "California Governor — December 11 executive order announcement",
+        "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 10, 2026",
     "slug": "2026-12-10-remote-compute-bill-nvidia-filing-enterprise-agents",
     "title": "U.S. defense bill targets remote AI compute; Nvidia details control weaknesses; Google broadens enterprise agent access.",
