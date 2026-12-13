@@ -85,6 +85,80 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 13, 2026",
+    "slug": "2026-12-13-model-download-registration-australia-data-governance",
+    "title": "U.S. lawmakers propose identity checks for selected foreign AI downloads; Australia seeks AI safeguards and less data retention ahead of G20.",
+    "overview": "Newly reviewed legislative text and official briefings expose competing approaches to cybersecurity: registering access to powerful models, reducing unnecessary personal data and seeking cooperation from frontier developers. Neither initiative is an enacted new obligation.",
+    "developments": [
+      {
+        "label": "UNITED STATES + CHINA / DEC 9–11 / MODEL ACCESS + PRIVACY",
+        "headline": "TRACE Act would require registration for certain foreign-origin AI models and tools",
+        "fact": "Representatives Josh Gottheimer and John Moolenaar announced the proposal on December 9. Their published draft would require covered distribution platforms to collect downloader identification and verified contact details, and stronger uploader identification. It covers specified models or derivatives linked to foreign entities of concern; foundation-model coverage depends on designated size, designation or declared sensitive use. The draft limits secondary use of registration data, requires security safeguards and deletion within two years of last account access. On December 10 China’s foreign ministry criticized the proposal as an expansion of national-security restrictions.",
+        "assessment": "The sponsors argue that identification would help investigations and deter misuse. It could also impose privacy and compliance costs on legitimate researchers, and create sensitive identity databases. Open weights can circulate beyond the original distributor, so registration alone cannot establish who later used a model. Beijing has an incentive to defend market access; its criticism does not establish that security concerns are unfounded. The sponsors’ attack-attribution claims require independent evidence. The draft is not a blanket ban or enacted law.",
+        "confidence": "HIGH: PUBLISHED DRAFT AND OFFICIAL RESPONSE · OPEN: ENACTMENT AND EFFECTIVENESS",
+        "sources": [
+          [
+            "Representatives Gottheimer and Moolenaar — December 9 TRACE Act announcement",
+            "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+          ],
+          [
+            "TRACE Act — sponsor-published December 7 draft text",
+            "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf"
+          ],
+          [
+            "Chinese foreign ministry — December 10 press conference",
+            "https://my.china-embassy.gov.cn/eng/fyrth/202612/t20261210_12077035.htm"
+          ]
+        ]
+      },
+      {
+        "label": "AUSTRALIA / DEC 11–12 / CYBERSECURITY + DATA GOVERNANCE",
+        "headline": "Australia plans data-minimization legislation and presses frontier AI companies ahead of G20",
+        "fact": "At a December 11 briefing, Prime Minister Anthony Albanese confirmed that a new privacy bill is intended for early 2027 to reduce unnecessary collection and encourage deletion of data no longer needed. He also announced planned meetings with the leaders of Anthropic, Google and OpenAI. In Miami on December 12 he reiterated that developers should help address cyberattacks rather than amplify them. Australian officials attributed part of the wider surge to increasingly capable AI, not every incident.",
+        "assessment": "Australia faces a dual incentive: obtain effective defensive tools from foreign suppliers while limiting misuse and reducing the amount of personal information exposed by breaches. Developers have incentives to retain access to allied markets and demonstrate defensive benefits. Data minimization can reduce exposure but cannot replace secure systems; the government’s claims of preparedness and AI-driven attack acceleration need independent outcome measures. No meeting agreement or new law has been confirmed.",
+        "confidence": "HIGH: OFFICIAL BRIEFINGS · OPEN: BILL TEXT, MEETING OUTCOMES AND INCIDENT ATTRIBUTION",
+        "sources": [
+          [
+            "Australian prime minister — December 11 Sydney briefing",
+            "https://www.pm.gov.au/media/press-conference-sydney-41"
+          ],
+          [
+            "Australian prime minister — December 12 Miami remarks",
+            "https://www.pm.gov.au/media/doorstop-miami"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Editorial inference: security policy can simultaneously call for more identity collection in model distribution and less unnecessary collection elsewhere. Proportionality, limited retention, demonstrable effectiveness and independent oversight matter in both cases. China’s December 11 response to Nvidia’s ownership proposal emphasized domestic innovation and open cooperation but supplied no evidence that restricted chips are irrelevant to Chinese AI development. These are attributed government positions and WirelessRumor analysis, not outputs from independent models.",
+    "correction": "FOLLOW-UP: The TRACE draft is distinct from the December 10 defense authorization proposal; its December 9 announcement is reported here after reviewing the text. Australia’s privacy bill is planned for early 2027, not in force. No G20 agreement or concrete Chinese countermeasure is reported. Prior updates and corrections remain unchanged.",
+    "sources": [
+      [
+        "Representatives Gottheimer and Moolenaar — December 9 TRACE Act announcement",
+        "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+      ],
+      [
+        "TRACE Act — sponsor-published December 7 draft text",
+        "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf"
+      ],
+      [
+        "Chinese foreign ministry — December 10 press conference",
+        "https://my.china-embassy.gov.cn/eng/fyrth/202612/t20261210_12077035.htm"
+      ],
+      [
+        "Australian prime minister — December 11 Sydney briefing",
+        "https://www.pm.gov.au/media/press-conference-sydney-41"
+      ],
+      [
+        "Australian prime minister — December 12 Miami remarks",
+        "https://www.pm.gov.au/media/doorstop-miami"
+      ],
+      [
+        "Chinese foreign ministry — December 11 press conference",
+        "https://lb.china-embassy.gov.cn/eng/fyrth/202612/t20261211_12078063.htm"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 12, 2026",
     "slug": "2026-12-12-chip-ownership-quantum-controls-federal-cyber-defense",
     "title": "Nvidia proposes retaining AI hardware ownership; U.S. expands technology controls and cyber defense; OpenAI deploys a more persistent model.",
