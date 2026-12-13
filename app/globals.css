@@ -225,3 +225,33 @@ radial-gradient(circle at 22% 0%,rgba(126,210,255,.12),transparent 26%),
 .infoPage p{font-size:clamp(17px,1.5vw,20px);line-height:1.8;color:#c0cfdb;max-width:820px}
 .infoPage a{color:#eaff75;text-decoration:underline;text-underline-offset:4px}
 .infoPage a:focus-visible{outline:2px solid #eaff75;outline-offset:4px}
+
+
+/* Brighter WirelessRumor home palette — December 2026 */
+.homePage{background:#f2f8ff;color:#17334e}
+.homePage .topbar{background:rgba(18,54,89,.97);color:white;border-color:#5a819e}
+.homePage .frontHero{background:radial-gradient(circle at 85% 20%,rgba(255,218,126,.65),transparent 35%),radial-gradient(circle at 15% 80%,rgba(91,226,210,.55),transparent 42%),linear-gradient(120deg,#1469a8,#4385c8 55%,#8876cb);color:white}
+.homePage .frontHero h1,.homePage .frontHero p{color:white}
+.homePage .frontHero h1 em{color:#fff1a8}
+.homePage .frontBrief{background:rgba(17,55,96,.75);border-color:#9ec5e3}
+.homePage .designNoteLink{background:#e3f3ff;border-color:#c4deed}
+.homePage .designNoteLink a{color:#155277}
+.homePage #latest{background:#eaf6ff;color:#17334e}
+.homePage #latest .sectionHead h2,.homePage #latest .dispatch h3,.homePage #latest .dispatch h3 a{color:#17334e}
+.homePage #latest .sectionHead p,.homePage #latest>p,.homePage #latest .dispatch>div{color:#45627b}
+.homePage #latest .dispatch{background:white;border-color:#c6ddeb;color:#17334e}
+.homePage .conversationFeature{background:#e8f7f1;color:#153e3b}
+.homePage .conversationFeature h2,.homePage .conversationIntro p{color:#153e3b}
+.homePage .conversationPrompts article{background:white;border-color:#b7ded2;color:#173e3b}
+.homePage .conversationPrompts small,.homePage .conversationPrompts a{color:#126e70}
+.homePage .claimUtility{background:#fff0e3;color:#51372b}
+.homePage .claimUtility h2,.homePage .claimUtility p{color:#51372b}
+.homePage .registryTeaser{background:#eae8ff;color:#282f63}
+.homePage .registryTeaser h2,.homePage .registryTeaser p{color:#282f63}
+.homePage .signalSection,.homePage .section:not(#latest){background:#f2f8ff;color:#17334e;border-color:#c6ddeb}
+.homePage .section:not(#latest) .sectionHead h2,.homePage .signalSection .sectionHead h2{color:#17334e}
+.homePage .section:not(#latest) .sectionHead p,.homePage .signalSection .sectionHead p{color:#49647b}
+.homePage .signalGrid article,.homePage .rumor{background:white;border-color:#c6ddeb;box-shadow:0 8px 22px rgba(25,75,125,.08)}
+.homePage .signalGrid h3,.homePage .rumor h3{color:#17334e}
+.homePage .signalGrid p,.homePage .rumor p{color:#49647b}
+.homePage .signalGrid small,.homePage .rumorTop b,.homePage .radarActions a,.homePage #latest .kicker{color:#176e82}
