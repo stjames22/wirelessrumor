@@ -85,6 +85,35 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 14, 2026 · FOLLOW-UP",
+    "slug": "2026-12-14-hawley-ai-export-research-investment-proposal",
+    "title": "A new U.S. Senate proposal targets AI research, capital and services to China—not just chips.",
+    "overview": "A separate legislative initiative announced December 14 would extend technology restrictions into research cooperation, investment and AI services. Its introduction does not change current law.",
+    "developments": [
+      {
+        "label": "UNITED STATES + CHINA / DEC 14 / PROPOSED AI RESTRICTIONS",
+        "headline": "Hawley announces No AI Chips to China Act",
+        "fact": "Senator Josh Hawley announced the bill's introduction on December 14. According to his office, it would restrict AI technology and intellectual-property transfers to China, support for Chinese AI development (including data-center services), research by U.S. companies in China or with Chinese companies, and U.S. investment in Chinese AI development. The sponsor invokes suspected chip diversion involving Megaspeed. The linked bill text was not accessible at the time of review; the scope described here is the sponsor's summary.",
+        "assessment": "The proposal seeks to close channels that remain beyond physical chip shipments. It could also constrain legitimate collaboration and commercial activity, accelerate Chinese substitution and impose difficult compliance questions on international research and cloud providers. Whether security benefits outweigh these costs depends on definitions, exemptions and enforcement. The sponsor has incentives to demonstrate a strong national-security stance; semiconductor firms have incentives to preserve sales, and Beijing has incentives to preserve access and develop domestic alternatives. Allegations of diversion do not establish guilt.",
+        "confidence": "HIGH: OFFICIAL ANNOUNCEMENT · OPEN: FULL TEXT, LEGISLATIVE PROGRESS AND EFFECTS",
+        "sources": [
+          [
+            "Senator Josh Hawley — December 14 bill announcement",
+            "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Editorial inference: the proposal points toward a broader separation of AI ecosystems. That is a possible policy direction, not evidence that such separation has occurred or that it would necessarily achieve its intended security goals. This is WirelessRumor analysis, not independent-model output.",
+    "correction": "FOLLOW-UP: This is a separate proposal from the defense authorization provisions and Treasury investment rulemaking previously covered. No enactment, new export ban or Chinese response to this particular bill is verified. The full text could not be retrieved, so no claim is made about detailed exceptions or statutory definitions. Earlier reporting and corrections remain intact.",
+    "sources": [
+      [
+        "Senator Josh Hawley — December 14 bill announcement",
+        "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 14, 2026",
     "slug": "2026-12-14-export-control-delisting-frontier-safety-g20",
     "title": "China removes a semiconductor supplier from its control list; Britain advances technical AI safeguards; Australia confirms frontier-model access talks.",
