@@ -85,6 +85,133 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 14, 2026",
+    "slug": "2026-12-14-export-control-delisting-frontier-safety-g20",
+    "title": "China removes a semiconductor supplier from its control list; Britain advances technical AI safeguards; Australia confirms frontier-model access talks.",
+    "overview": "Primary records show selective trade relief alongside continuing export-control tensions, and concrete steps toward oversight of advanced AI. Diplomatic discussions and voluntary guidance are not enforceable international agreements.",
+    "developments": [
+      {
+        "label": "CHINA + UNITED STATES + EUROPE / DEC 14 / EXPORT CONTROLS",
+        "headline": "Beijing delists a German materials supplier while opposing new U.S. technology controls",
+        "fact": "China’s Commerce Ministry made Announcement 68 effective on December 14, removing Sindlhauser Materials GmbH from its export-control list. The firm describes itself as a supplier to semiconductor and related industries. The ministry says the company fulfilled commitments following its July listing; ordinary dual-use export licensing still applies. Separately, the ministry criticized the new U.S. quantum and semiconductor controls and said it would assess their impact and take necessary measures.",
+        "assessment": "The delisting is a concrete administrative change, unlike the warning about U.S. controls. Selective relief can encourage compliance and preserve commercial relationships while retaining leverage. Beijing’s account of the company’s conduct is not independently verified. U.S. security rationales and Chinese assertions about economic harm both require evidence; neither the delisting nor the warning establishes a wider trade deal or new retaliation.",
+        "confidence": "HIGH: EFFECTIVE ANNOUNCEMENT AND OFFICIAL STATEMENTS · OPEN: COMMERCIAL EFFECTS AND COUNTERMEASURES",
+        "sources": [
+          [
+            "China Ministry of Commerce — December 14 response to U.S. quantum and semiconductor controls (Chinese)",
+            "https://www.mofcom.gov.cn/syxwfb/art/2026/art_918a14a120f246fd8a63bbf8f20200df.html"
+          ],
+          [
+            "China Ministry of Commerce — Announcement 68, December 14 (Chinese)",
+            "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_f7a61ffe07444bd5acce841b155faf35.html"
+          ],
+          [
+            "China Ministry of Commerce — December 14 delisting explanation (Chinese)",
+            "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_fae28dee44e84612ba02d758aaf01c6c.html"
+          ],
+          [
+            "Sindlhauser Materials — company and semiconductor supply profile",
+            "https://www.sindlhauser.de/en/unternehmen-vakuumbeschichtung-werkstoffe-allgaeu.html"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED KINGDOM / DEC 10–13 / FRONTIER AI GOVERNANCE",
+        "headline": "UK publishes practical draft safeguards before its 2027 G20 presidency",
+        "fact": "The UK AI Security Institute released three voluntary technical drafts on December 10 covering monitoring of high-risk internal systems, disclosure of AI research automation and documentation of high-stakes decisions. It proposes independently checked evidence and senior accountability before risky activities begin. On December 13 the prime minister confirmed AI would be central to the UK’s G20 presidency in 2027.",
+        "assessment": "The new technical drafts move beyond the previously announced Manchester Compact aspiration by specifying evidence that developers could produce. Labs may favor flexible standards over binding controls; governments benefit from greater visibility into private research. Independence, secure information access and effective interventions need practical verification. The drafts neither certify a lab as safe nor impose new obligations.",
+        "confidence": "HIGH: PUBLISHED DRAFT GUIDANCE · OPEN: ADOPTION AND EFFECTIVENESS",
+        "sources": [
+          [
+            "UK AI Security Institute — first technical best practices",
+            "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+          ],
+          [
+            "UK Cabinet Office — December 10 voluntary guidance announcement",
+            "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+          ],
+          [
+            "UK Prime Minister — December 13 G20 agenda",
+            "https://www.gov.uk/government/news/prime-minister-putting-british-values-back-on-the-world-stage-as-he-heads-to-g20-in-miami"
+          ]
+        ]
+      },
+      {
+        "label": "AUSTRALIA + UNITED STATES / DEC 13–14 / MODEL ACCESS + CYBERSECURITY",
+        "headline": "Australia confirms talks with frontier developers on defensive access and oversight",
+        "fact": "Official transcripts confirm December 13 meetings with the CEOs of Anthropic, Google and OpenAI. In a December 14 briefing, the Australian prime minister said frontier-model access was explicitly discussed, credited existing assistance to the Australian Signals Directorate and outlined intended national standards for independent evaluation and rapid incident notification. The published remarks do not specify new access terms or a signed agreement.",
+        "assessment": "This advances yesterday’s report from planned meetings to documented engagement. Australia seeks effective defensive access and stronger accountability, while suppliers seek commercial opportunity and public trust. Claims about the source and scale of AI-assisted attacks need independent incident evidence; neither open nor closed distribution alone establishes safety. No new access entitlement, contractual commitment or enacted national standard is established.",
+        "confidence": "HIGH: OFFICIAL MEETING RECORDS · OPEN: ACCESS TERMS, IMPLEMENTATION AND OUTCOMES",
+        "sources": [
+          [
+            "Australian prime minister — December 13 remarks with Anthropic",
+            "https://www.pm.gov.au/media/remarks-miami-usa"
+          ],
+          [
+            "Australian prime minister — December 13 remarks with Google",
+            "https://www.pm.gov.au/media/remarks-miami-usa-0"
+          ],
+          [
+            "Australian prime minister — December 13 remarks with OpenAI",
+            "https://www.pm.gov.au/media/remarks-miami-usa-1"
+          ],
+          [
+            "Australian prime minister — December 14 Miami press conference",
+            "https://www.pm.gov.au/media/press-conference-miami-usa"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Editorial inference: governments are pursuing both selective access to strategic technology and stronger oversight of its use. Security claims should be evaluated by actual risk reduction, proportionality and independent verification, not by the nationality of the supplier or the prestige of a diplomatic meeting. This is WirelessRumor analysis, not simulated independent-model output.",
+    "correction": "FOLLOW-UP: Today’s Chinese response concerns the separate quantum and semiconductor rule discussed December 12, not the proposed defense bill covered December 11. The UK drafts refine the Manchester Compact proposal covered December 1; the Australian meetings update December 13’s planned engagement. No G20 consensus or new U.S.–China AI dialogue outcome is confirmed. Earlier reporting and corrections remain unchanged.",
+    "sources": [
+      [
+        "China Ministry of Commerce — December 14 response to U.S. quantum and semiconductor controls (Chinese)",
+        "https://www.mofcom.gov.cn/syxwfb/art/2026/art_918a14a120f246fd8a63bbf8f20200df.html"
+      ],
+      [
+        "China Ministry of Commerce — Announcement 68, December 14 (Chinese)",
+        "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_f7a61ffe07444bd5acce841b155faf35.html"
+      ],
+      [
+        "China Ministry of Commerce — December 14 delisting explanation (Chinese)",
+        "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_fae28dee44e84612ba02d758aaf01c6c.html"
+      ],
+      [
+        "Sindlhauser Materials — company and semiconductor supply profile",
+        "https://www.sindlhauser.de/en/unternehmen-vakuumbeschichtung-werkstoffe-allgaeu.html"
+      ],
+      [
+        "UK AI Security Institute — first technical best practices",
+        "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+      ],
+      [
+        "UK Cabinet Office — December 10 voluntary guidance announcement",
+        "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+      ],
+      [
+        "UK Prime Minister — December 13 G20 agenda",
+        "https://www.gov.uk/government/news/prime-minister-putting-british-values-back-on-the-world-stage-as-he-heads-to-g20-in-miami"
+      ],
+      [
+        "Australian prime minister — December 13 remarks with Anthropic",
+        "https://www.pm.gov.au/media/remarks-miami-usa"
+      ],
+      [
+        "Australian prime minister — December 13 remarks with Google",
+        "https://www.pm.gov.au/media/remarks-miami-usa-0"
+      ],
+      [
+        "Australian prime minister — December 13 remarks with OpenAI",
+        "https://www.pm.gov.au/media/remarks-miami-usa-1"
+      ],
+      [
+        "Australian prime minister — December 14 Miami press conference",
+        "https://www.pm.gov.au/media/press-conference-miami-usa"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 13, 2026",
     "slug": "2026-12-13-model-download-registration-australia-data-governance",
     "title": "U.S. lawmakers propose identity checks for selected foreign AI downloads; Australia seeks AI safeguards and less data retention ahead of G20.",
