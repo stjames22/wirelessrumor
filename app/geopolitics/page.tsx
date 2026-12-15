@@ -85,6 +85,85 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 15, 2026",
+    "slug": "2026-12-15-deepseek-hybrid-compute-desktop-agents-human-oversight",
+    "title": "China's DeepSeek expands agent capabilities on mixed-origin chips; OpenAI expands desktop access while pledging human control.",
+    "overview": "The December 14 releases and December 15 enterprise data put AI competition into practical deployment, semiconductor substitution and oversight. The primary records are corporate disclosures, not independent validation.",
+    "developments": [
+      {
+        "label": "CHINA + UNITED STATES / DEC 14 / COMPUTE + MODEL ACCESS",
+        "headline": "DeepSeek releases a hybrid-hardware-trained model update",
+        "fact": "DeepSeek says V4.1-Flash-1214 was trained using both Nvidia and Huawei Ascend 950DT processors. It announced availability through its web, app and API without a price change; its model card offers MIT-licensed weights. It reports improved long-duration agent tasks and coding, including an OSWorld V2.1 score of 83.3 on an offline subset. The developer also reports improvements in skills relevant to AI training infrastructure.",
+        "assessment": "Mixed hardware training suggests a route toward reducing dependence on any one supplier, not evidence of complete Chinese semiconductor independence. Hardware shares, training costs, chip provenance and comparative efficiency remain unknown. DeepSeek benefits from highlighting domestic hardware compatibility and affordable access; Nvidia and Huawei benefit from ecosystem adoption. The benchmarks use specified harnesses and selected tasks; they do not establish unrestricted autonomy or demonstrate a self-improving closed loop. Open weights can expand choice while hosted services and local installations pose different security and data-governance obligations.",
+        "confidence": "HIGH: RELEASE AND LICENSE RECORD · ATTRIBUTED: HARDWARE AND PERFORMANCE CLAIMS",
+        "sources": [
+          [
+            "DeepSeek — December 14 API changelog",
+            "https://api-docs.deepseek.com/updates/"
+          ],
+          [
+            "DeepSeek — December 14 model card and weights",
+            "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 14 / DEPLOYED DESKTOP AGENTS + DATA GOVERNANCE",
+        "headline": "OpenAI begins rolling out Skydive with live desktop interaction",
+        "fact": "OpenAI announced a macOS desktop rollout for eligible Pro users outside the EEA, UK and Switzerland, and Business Premium users globally. The tool accepts voice or text and acts across desktop applications. OpenAI reports substantially faster interaction in its own evaluations. It says the live screen and microphone media are not retained, but text transcripts, screen summaries and action records may be retained when safeguards flag concerns.",
+        "assessment": "The release is evidence of a product rollout, not universal access or independently proven reliability. Direct desktop access makes legacy applications more accessible but raises questions about least-privilege access, exposure of sensitive on-screen data, authorization boundaries and the ability to interrupt unintended actions. OpenAI has commercial incentives to make its desktop interface indispensable and reputational incentives to emphasize privacy and safety. Actual retention controls, intervention reliability and real-workflow outcomes warrant independent testing.",
+        "confidence": "HIGH: ANNOUNCED ROLLOUT AND DISCLOSED POLICY · OPEN: FIELD PERFORMANCE AND ENFORCEMENT",
+        "sources": [
+          [
+            "OpenAI — December 14 Skydive announcement",
+            "https://openai.com/index/meet-skydive/"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 14–15 / RESEARCH OVERSIGHT + ADOPTION",
+        "headline": "OpenAI distinguishes human-directed AI research from fully autonomous improvement",
+        "fact": "OpenAI's December 14 statement says it is not pursuing a fully autonomous cycle of successive model development, and proposes human review of evidence before adopting new training methods. It says metrics of researcher comprehension and control are under development. A December 15 company study reports that its agentic products accounted for 76% of measured enterprise output tokens in November; the top decile of eligible firms generated 8.1 times the output tokens per active user of the middle decile, up from 4.9 in May under its revised methodology.",
+        "assessment": "The oversight statement describes intended practice, not an enforceable industry commitment or external audit. The usage study measures activity within a provider's customer population, not economic productivity, task success or all enterprises. OpenAI has incentives to promote increased use while assuring governments that frontier development remains accountable. DeepSeek likewise has incentives to advertise research automation. Both claims should face equivalent scrutiny: independent capability evaluations, documented authorization, meaningful human comprehension and evidence that oversight can actually stop unsafe work.",
+        "confidence": "HIGH: PUBLISHED STATEMENTS AND MEASUREMENT DEFINITIONS · OPEN: INDEPENDENT OUTCOMES",
+        "sources": [
+          [
+            "OpenAI — December 14 human understanding statement",
+            "https://openai.com/index/preserving-human-understanding/"
+          ],
+          [
+            "OpenAI — December 15 enterprise usage study",
+            "https://openai.com/index/enterprise-ai-in-2027/"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor inference: export restrictions may change the mix of hardware used for AI without preventing all capability progress. At the same time, faster desktop agents intensify the need for practical human oversight. Corporate promises and benchmarks are not independent evidence of safety, and neither US nor Chinese leadership is established by a single release. This is editorial synthesis, not a simulated independent-model roundtable.",
+    "correction": "NEW RECORD: The earlier December 12 and 14 entries already covered US quantum and semiconductor licensing and Beijing's response; they are not repeated as new developments. Reports of a renewed Nvidia shipment pause and a new US regulatory agency proposal are not treated here as established changes pending direct primary records. No independent benchmark replication, hardware inspection or audit of the vendors' safeguards was performed. Earlier reporting and corrections are preserved.",
+    "sources": [
+      [
+        "DeepSeek — December 14 API changelog",
+        "https://api-docs.deepseek.com/updates/"
+      ],
+      [
+        "DeepSeek — December 14 model card and weights",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      [
+        "OpenAI — December 14 Skydive announcement",
+        "https://openai.com/index/meet-skydive/"
+      ],
+      [
+        "OpenAI — December 14 human understanding statement",
+        "https://openai.com/index/preserving-human-understanding/"
+      ],
+      [
+        "OpenAI — December 15 enterprise usage study",
+        "https://openai.com/index/enterprise-ai-in-2027/"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 14, 2026 · FOLLOW-UP",
     "slug": "2026-12-14-hawley-ai-export-research-investment-proposal",
     "title": "A new U.S. Senate proposal targets AI research, capital and services to China—not just chips.",
