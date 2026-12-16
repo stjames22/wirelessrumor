@@ -85,6 +85,93 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 16, 2026",
+    "slug": "2026-12-16-doral-chip-diplomacy-national-ai-governance-state-litigation",
+    "title": "G20 favors national AI governance as Beijing reports chip cooperation and U.S. states seek a frontier training halt.",
+    "overview": "New official records reveal three distinct approaches to AI control: international diplomacy, voluntary cooperation and domestic litigation. None by itself establishes a new binding bilateral agreement or a court-ordered pause.",
+    "developments": [
+      {
+        "label": "CHINA + UNITED STATES / DEC 15–16 / SEMICONDUCTOR DIPLOMACY",
+        "headline": "Beijing reports U.S. willingness to expand chip exports",
+        "fact": "China's Foreign Ministry published its account of the December 15 Trump–Xi dinner on December 16, attributing to Trump a willingness to sell additional chips and describing agreement on semiconductor cooperation. The subsequent ministry briefing supplied no specifics on chip types, volumes, licensing or agreed AI controls. No matching U.S. bilateral readout was located.",
+        "assessment": "Beijing has incentives to signal stable access to American compute and portray bilateral engagement as productive. Washington faces competing incentives from commercial exporters and national-security advocates. A diplomatic statement does not amend export rules or prove licenses have been granted. The December 15 effective quantum and semiconductor controls already covered in our archive remain a separate matter.",
+        "confidence": "HIGH: CHINESE READOUT EXISTS · UNCONFIRMED: U.S. COMMITMENTS AND IMPLEMENTATION",
+        "sources": [
+          [
+            "China MFA — December 16 dinner readout",
+            "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+          ],
+          [
+            "China MFA — December 16 press conference",
+            "https://bb.china-embassy.gov.cn/eng/fyrth/202612/t20261216_12081065.htm"
+          ]
+        ]
+      },
+      {
+        "label": "G20 / DEC 15 / GOVERNANCE + STATE MESSAGING",
+        "headline": "Doral declaration emphasizes sovereign AI policy and voluntary cooperation",
+        "fact": "The G20 declaration published by the White House endorses risk-based deployment, cybersecurity resilience, workforce preparation and national authority over emerging-technology policy. International cooperation is described as voluntary. China's official account of Xi's December 15 speech announces a planned research center on emerging-technology governance and invites G20 participation.",
+        "assessment": "The declaration accommodates differing domestic regulatory approaches; it does not create common enforceable frontier-model limits. The White House has an incentive to emphasize regulatory flexibility and growth, while Beijing seeks influence through international institutions and access for developing economies. Both present human benefit and safety as goals; neither statement demonstrates that its proposed governance delivers those outcomes. The declaration's use of super intelligence as a diplomatic label for AI is not evidence of achieved superhuman general capability.",
+        "confidence": "HIGH: PUBLISHED DECLARATION AND SPEECH · OPEN: IMPLEMENTATION",
+        "sources": [
+          [
+            "White House — December 15 Doral Declaration",
+            "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+          ],
+          [
+            "China MFA — December 15 G20 remarks",
+            "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261216_12080693.html"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 16 / FRONTIER MODEL ACCESS + LEGAL ACCOUNTABILITY",
+        "headline": "State attorneys general seek independent safety review and a halt to new high-risk training",
+        "fact": "New Mexico and Rhode Island announced federal litigation in Rhode Island against entities associated with U.S. and Chinese AI developers. The states report seeking an expedited preliminary injunction against OpenAI, Anthropic, Google, SpaceX and Meta to stop new high-risk training and releases until independent safety review establishes reasonable safety. The broader requested remedies include incident disclosures, whistleblower protection and dedicated safety research resources.",
+        "assessment": "The states' claims are allegations, not judicial findings; a requested injunction is not an issued order. Public-interest enforcement may address gaps left by voluntary corporate commitments, but defining high-risk systems, verifying safeguards and enforcing remedies across borders are difficult. Companies have incentives to defend commercial freedom and their safety records; plaintiffs have incentives to establish urgency and jurisdiction. Neither allegations nor vendor assurances substitute for tested evidence. The two official releases differ on whether Louisiana is among the plaintiffs, so the exact coalition count is withheld pending the docket.",
+        "confidence": "HIGH: OFFICIAL FILING ANNOUNCEMENTS · OPEN: MERITS, SCOPE AND COURT OUTCOME",
+        "sources": [
+          [
+            "New Mexico DOJ — December 16 lawsuit announcement",
+            "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/"
+          ],
+          [
+            "Rhode Island AG — December 16 lawsuit announcement",
+            "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor inference: national sovereignty at the G20 does not imply domestic consensus. The same week that governments emphasize voluntary cooperation, state litigants seek compulsory oversight and Beijing signals a desire for more U.S. compute. The meaningful tests are actual licensing decisions, enforceable rules, independent evaluations and court orders—not claims of leadership or safety alone. This is editorial synthesis, not independent model testimony.",
+    "correction": "NEW RECORD: The December 12 and 14 coverage of quantum and semiconductor export controls is preserved without repetition. The reported Nvidia shipment suspension remains outside this update because direct corporate confirmation was not located. The litigation is summarized from the two official plaintiff announcements; the full pleadings and defendant responses were not independently reviewed. No existing entry or source was altered.",
+    "sources": [
+      [
+        "China MFA — December 16 dinner readout",
+        "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+      ],
+      [
+        "China MFA — December 16 press conference",
+        "https://bb.china-embassy.gov.cn/eng/fyrth/202612/t20261216_12081065.htm"
+      ],
+      [
+        "White House — December 15 Doral Declaration",
+        "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      ],
+      [
+        "China MFA — December 15 G20 remarks",
+        "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261216_12080693.html"
+      ],
+      [
+        "New Mexico DOJ — December 16 lawsuit announcement",
+        "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/"
+      ],
+      [
+        "Rhode Island AG — December 16 lawsuit announcement",
+        "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 15, 2026",
     "slug": "2026-12-15-deepseek-hybrid-compute-desktop-agents-human-oversight",
     "title": "China's DeepSeek expands agent capabilities on mixed-origin chips; OpenAI expands desktop access while pledging human control.",
