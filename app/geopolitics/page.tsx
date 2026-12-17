@@ -85,6 +85,109 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 17, 2026",
+    "slug": "2026-12-17-gemini-child-privacy-physical-agent-standard-chip-oversight",
+    "title": "Google faces a $1 billion privacy settlement, physical AI agents gain a common interface, and U.S. chip oversight intensifies.",
+    "overview": "New records from December 16–17 bring AI governance into the design of default access, permissions over physical equipment and accountability for semiconductor controls. Agreements and company demonstrations must be distinguished from implemented safeguards.",
+    "developments": [
+      {
+        "label": "UNITED STATES / DEC 16 / DATA GOVERNANCE + MODEL ACCESS",
+        "headline": "FTC files a proposed $1 billion Gemini children's privacy settlement",
+        "fact": "The FTC filed a complaint and stipulated order alleging that Google activated Gemini chat and AI search features for children under 13 without adequate notice or verifiable parental consent. The proposed $1 billion settlement also requires parental controls, a non-chat search option and deletion of certain children's data subject to exceptions. The FTC lists the case as pending; the order requires judicial approval. Google separately announced plans to offer families and schools a search mode without specified AI features in the coming months.",
+        "assessment": "Google has commercial incentives to make AI a default interface and promote learning benefits; regulators have incentives to demonstrate that existing privacy law applies to new interfaces. The allegations are not adjudicated findings, and promised controls are not evidence of implementation. The meaningful tests are actual consent flows, deletion practices and whether disabling AI works without penalty.",
+        "confidence": "HIGH: FILED SETTLEMENT AND COMPANY ANNOUNCEMENT · OPEN: COURT APPROVAL AND COMPLIANCE",
+        "sources": [
+          [
+            "FTC — December 16 announcement",
+            "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+          ],
+          [
+            "FTC — case 2423011 and filed documents",
+            "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+          ],
+          [
+            "Google — December 16 response and planned controls",
+            "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+          ]
+        ]
+      },
+      {
+        "label": "GLOBAL / DEC 16 / PHYSICAL AI + DEPLOYED CAPABILITIES",
+        "headline": "Anthropic and Arm extend a hardware interface for AI agents",
+        "fact": "Anthropic and Arm announced expanded work with HHMI Janelia on the Model Hardware Standard, a research-preview interface for agents to discover devices and request authorized actions. Partners report integration work spanning industrial robots, sensors and cloud toolkits, including robot-program authoring demonstrations. The companies say they are preparing an open-source release; that release is not yet established by the announcements.",
+        "assessment": "A shared interface could reduce integration costs and dependence on individual model providers, but it could also expand the reach of compromised or mistaken agents. Device-level permissions and safety interlocks matter independently of model safeguards. Anthropic and Arm both benefit from ecosystem expansion; partner demonstrations are not independent evidence of safe fleet-wide operation. Deployment scale, failure rates, auditability and interoperability need testing.",
+        "confidence": "HIGH: PARTNER ANNOUNCEMENTS · OPEN: INDEPENDENT SAFETY AND DEPLOYMENT SCALE",
+        "sources": [
+          [
+            "Anthropic — December 16 research preview",
+            "https://www.anthropic.com/news/model-hardware-standard-arm"
+          ],
+          [
+            "Arm — December 16 partner announcement",
+            "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES + CHINA / DEC 16–17 / CHIP CONTROL ACCOUNTABILITY",
+        "headline": "U.S. export oversight confronts conflicting commercial and security priorities",
+        "fact": "The Senate Banking Committee scheduled a December 17 export-control oversight hearing with Commerce Secretary Howard Lutnick. In his published prepared testimony, Lutnick reports export-control penalties of $324 million in 2025 versus $16 million in 2024 and describes future domestic chip-production ambitions. Ranking member Elizabeth Warren separately requested records on China-related chip licenses. In a December 16 direct interview with Reuters, President Trump indicated conditional openness to reciprocal AI safeguards and discussed possible sales of less advanced chips to China.",
+        "assessment": "The administration emphasizes domestic manufacturing and enforcement; congressional scrutiny focuses on licensing decisions and diversion risks. Penalty totals alone do not establish deterrence, and investment commitments are not operating capacity. Trump's interview clarifies the U.S. position discussed in yesterday's entry, but neither diplomatic language nor prepared testimony establishes a new license or bilateral safety agreement. Hearing exchanges and enforcement outcomes require separate verification.",
+        "confidence": "HIGH: OFFICIAL HEARING RECORD AND ATTRIBUTED INTERVIEW · OPEN: LICENSING AND ENFORCEMENT OUTCOMES",
+        "sources": [
+          [
+            "Senate Banking — December 17 hearing",
+            "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+          ],
+          [
+            "Commerce Secretary — prepared testimony",
+            "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf"
+          ],
+          [
+            "Senate Banking minority — December 14 records request",
+            "https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/"
+          ],
+          [
+            "Reuters — December 16 direct interview with Trump",
+            "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor inference: access is increasingly a design decision, not just a question of model capability. The same principle applies to children's accounts, industrial equipment and advanced compute: the authority to grant, limit, audit and revoke access matters more than assurances that a system is safe. This is editorial analysis, not independent model testimony.",
+    "correction": "FOLLOW-UP TO DECEMBER 16: Trump's direct interview adds an attributed U.S. account to the earlier Chinese readout; no new binding export rule or AI agreement is established. The FTC case is pending, not a final court finding. The full December 17 hearing exchanges and claims of further Nvidia shipment suspensions were not independently confirmed. Earlier entries and source links are unchanged.",
+    "sources": [
+      [
+        "FTC — Gemini case",
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+      ],
+      [
+        "Google — planned controls",
+        "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+      ],
+      [
+        "Anthropic — hardware standard",
+        "https://www.anthropic.com/news/model-hardware-standard-arm"
+      ],
+      [
+        "Arm — hardware standard",
+        "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard"
+      ],
+      [
+        "Senate — export oversight hearing",
+        "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+      ],
+      [
+        "Commerce — prepared testimony",
+        "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf"
+      ],
+      [
+        "Reuters — direct presidential interview",
+        "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 16, 2026",
     "slug": "2026-12-16-doral-chip-diplomacy-national-ai-governance-state-litigation",
     "title": "G20 favors national AI governance as Beijing reports chip cooperation and U.S. states seek a frontier training halt.",
