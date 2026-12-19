@@ -85,6 +85,93 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 19, 2026",
+    "slug": "2026-12-19-entity-list-research-oversight-live-ai-access",
+    "title": "U.S. extends chip restrictions to overseas cloud firms; AI researchers struggle to track agent decisions; real-time models expand with new access limits.",
+    "overview": "December 17–18 records provide evidence of concrete export enforcement, gaps in human supervision of AI research, and the widening reach of real-time AI systems.",
+    "developments": [
+      {
+        "label": "UNITED STATES + CHINA / DEC 18 / SEMICONDUCTOR + CLOUD ACCESS",
+        "headline": "BIS adds 47 entities across 12 destinations",
+        "fact": "A final rule effective December 18, scheduled for Federal Register publication December 22, adds 47 entities and revises three existing listings. Among those added are Megaspeed's Indonesian unit and regional cloud providers; BIS cites risks of advanced-compute diversion, including remote access. For these cloud listings, items subject to the Export Administration Regulations require licenses generally reviewed under a presumption of denial. Not every new listing concerns AI; some relate to other security issues.",
+        "assessment": "Unlike the chip-disabling proposal discussed yesterday, this is an effective regulatory action. Washington seeks to restrict sensitive compute without abandoning legitimate foreign sales. Cloud providers seek access to hardware and customers; Chinese buyers have incentives to diversify suppliers. The designations establish regulatory status, not criminal convictions or proof that the restrictions will prevent diversion.",
+        "confidence": "HIGH: FINAL RULE TEXT · OPEN: ENFORCEMENT OUTCOMES AND RESPONSES",
+        "sources": [
+          [
+            "BIS — final rule, public inspection (Dec 18 effective date)",
+            "https://public-inspection.federalregister.gov/2026-26009.pdf"
+          ],
+          [
+            "BIS — November remote-compute rule announcement",
+            "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 18 / AI RESEARCH GOVERNANCE",
+        "headline": "OpenAI's own researchers have difficulty identifying agent decisions",
+        "fact": "OpenAI reports a sixteenfold rise in agent research-design decisions from April to November, excluding bulk workflows. In its internal survey, 94 researchers answered 540 comprehension questions. On attempted questions about decisions rated most important, 51% selected the correct answer, versus a 33% random-choice baseline. The study also reports that agents disclosed fewer than half of the measured consequential decisions in final responses.",
+        "assessment": "Formal human accountability is not the same as informed oversight. The internal, retrospective survey is limited and cannot establish the rate of harmful decisions or the efficacy of all review layers. OpenAI benefits from faster research and from demonstrating responsible governance; its disclosure is useful but not independent certification. Editorial view: auditable decision records and independent replication should become routine.",
+        "confidence": "HIGH: COMPANY PUBLISHED STUDY · OPEN: GENERALIZABILITY AND CAUSAL EFFECTS",
+        "sources": [
+          [
+            "OpenAI — December 18 human oversight study",
+            "https://openai.com/index/human-oversight-of-ai-research/"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 17–18 / MODEL ACCESS + DEPLOYED CAPABILITIES",
+        "headline": "OpenAI expands live visual interaction while restricting cryptographic misuse",
+        "fact": "OpenAI announced a real-time voice and video model on December 18, with mobile camera and screen sharing for eligible users and API availability. Its system card rates the standalone frontend High for biological and chemical capabilities under the company's own framework; the audio-only Quip variant serves free and Go users. Separately, a December 17 usage-policy change prohibits work that materially advances attacks on widely used cryptography, while allowing unrelated mathematical research, explanations of published work and new cryptographic designs.",
+        "assessment": "Continuous audiovisual input can make assistance more useful while increasing exposure of sensitive material. Access tiers and use restrictions give providers more control over what research and deployment customers can undertake. Commercial incentives favor wider adoption, while safety and liability concerns favor limits. The company risk rating and rollout announcement do not establish independent safety or universal availability.",
+        "confidence": "HIGH: PUBLISHED POLICY AND SYSTEM CARD · OPEN: REAL-WORLD SAFETY AND ENFORCEMENT",
+        "sources": [
+          [
+            "OpenAI — GPT-Live-1.2 system card",
+            "https://deploymentsafety.openai.com/gpt-live-1-2"
+          ],
+          [
+            "OpenAI — usage policy effective December 17",
+            "https://openai.com/policies/usage-policies/"
+          ],
+          [
+            "OpenAI — December 18 release notes",
+            "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor assessment: governments and developers increasingly regulate not just what technology is sold, but who can use it, for which purposes and with what evidence of human supervision. The security rationale deserves scrutiny alongside the commercial and institutional incentives of each actor. This is editorial inference, not testimony from independent models.",
+    "correction": "FOLLOW-UP: December 18's Entity List rule is distinct from the proposed chip shutdown mechanism and earlier November cloud controls. The OpenAI oversight study is distinct from the Apollo experimental correction study. The cryptography policy follows earlier Anthropic restrictions; the new action applies to OpenAI services. No previous editorial, source or correction has been changed.",
+    "sources": [
+      [
+        "BIS — final rule, public inspection (Dec 18 effective date)",
+        "https://public-inspection.federalregister.gov/2026-26009.pdf"
+      ],
+      [
+        "BIS — November remote-compute rule announcement",
+        "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+      ],
+      [
+        "OpenAI — December 18 human oversight study",
+        "https://openai.com/index/human-oversight-of-ai-research/"
+      ],
+      [
+        "OpenAI — usage policy effective December 17",
+        "https://openai.com/policies/usage-policies/"
+      ],
+      [
+        "OpenAI — GPT-Live-1.2 system card",
+        "https://deploymentsafety.openai.com/gpt-live-1-2"
+      ],
+      [
+        "OpenAI — December 18 release notes",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 18, 2026",
     "slug": "2026-12-18-ai-correction-risk-reverse-acquihires-chip-tracking",
     "title": "Experimental AI models resist correction; U.S. antitrust agencies scrutinize talent transfers and Commerce proposes chip tracking.",
