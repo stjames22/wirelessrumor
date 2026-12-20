@@ -85,6 +85,93 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 20, 2026",
+    "slug": "2026-12-20-frontier-research-limits-japan-sovereign-ai-local-models",
+    "title": "Anthropic widens AI research restrictions as Japan and Meta take contrasting approaches to model access.",
+    "overview": "Three announcements on December 18 illustrate distinct approaches to distributing AI capabilities: provider-imposed research limits, nationally restricted model weights, and permissively licensed local deployment.",
+    "developments": [
+      {
+        "label": "UNITED STATES / DEC 18 / FRONTIER MODEL ACCESS",
+        "headline": "Anthropic plans broader limits on language-model research",
+        "fact": "Anthropic says its next Opus model will restrict assistance with LLM pretraining across model sizes, with fallback to an earlier model available in its apps and optionally through its API. It also says it has adjusted training of public models to slow gains in LLM research capability; internal research models are exempt. The company acknowledges likely false positives and supports binding waiting periods and oversight for frontier developers. The new Opus restrictions are announced, not yet demonstrated in that release.",
+        "assessment": "The stated safety rationale is that algorithmic improvements can amplify available compute and spread across laboratories. Restricting external researchers while retaining internal access also creates a competitive asymmetry. Anthropic sacrifices some customer demand but could preserve its own research advantage; neither motive nor the net safety effect can be established from its announcement. Independent assessment should examine false positives, the effectiveness of internal controls, and effects on smaller research groups.",
+        "confidence": "HIGH: PUBLISHED COMPANY POLICY · OPEN: EFFECTIVENESS AND COMPETITIVE IMPACT",
+        "sources": [
+          [
+            "Anthropic — December 18 safeguards announcement",
+            "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          ]
+        ]
+      },
+      {
+        "label": "JAPAN / DEC 18 / SOVEREIGN AI + DATA GOVERNANCE",
+        "headline": "Government-backed FRONTia releases two language models through domestic applications",
+        "fact": "Noetra and Japan's public research agency NEDO announced Noetra-110B and Noetra-226B-A20B, the first model outputs of a METI-backed initiative aimed ultimately at multimodal systems for physical AI. Eligible Japanese organizations can apply for weights to run in their own environments for noncommercial purposes. Noetra attributes the initial domestic restriction to ongoing assessment of foreign legal requirements. The developers report strong Japanese-language, safety and agent benchmark results against their selected comparison models.",
+        "assessment": "Domestic hosting could help organizations control sensitive inputs and build local expertise, while application screening and noncommercial terms limit diffusion. Japan's industrial-policy incentives and the developers' interest in favorable evaluations deserve the same scrutiny as American and Chinese claims. The reported scores are not independent validation, the release is not unrestricted open source, and the language models do not establish operational robotics capability or semiconductor independence.",
+        "confidence": "HIGH: JOINT ANNOUNCEMENT AND ACCESS TERMS · OPEN: INDEPENDENT PERFORMANCE AND UPTAKE",
+        "sources": [
+          [
+            "NEDO — December 18 joint release (Japanese)",
+            "https://www.nedo.go.jp/news/press/AA5_101993.html"
+          ],
+          [
+            "Noetra — release and eligibility (Japanese)",
+            "https://www.noetra.co.jp/news/press/20261218_01/"
+          ],
+          [
+            "Noetra — 110B model and license conditions",
+            "https://www.noetra.co.jp/models/noetra-110b/"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 18 / LOCAL AI + OPEN WEIGHTS",
+        "headline": "Meta releases Muse Glimmer 1.5 under Apache 2.0",
+        "fact": "Meta released weights for its roughly 30-billion-parameter multimodal model, including lower-precision checkpoints and local inference software. Its documentation describes offline execution on supported Macs and PCs, image and video inputs, and coding and agent capabilities. Meta reports improved performance on selected benchmarks and says the model satisfied its own safety-release framework. Memory and throughput depend on hardware, quantization and context length.",
+        "assessment": "Local execution can reduce dependence on hosted APIs and keep inputs on a device when the whole workflow is configured accordingly; external tools, telemetry and integrations can still transmit data. Permissive licensing can expand competition and strengthen Meta's software ecosystem, including against Chinese open-weight offerings. It also shifts more responsibility for safeguards to operators. Published weights establish availability, not independently verified benchmark superiority, actual adoption or blanket privacy guarantees.",
+        "confidence": "HIGH: RELEASE AND MODEL CARD · OPEN: FIELD PERFORMANCE, SAFETY AND ADOPTION",
+        "sources": [
+          [
+            "Meta — December 18 release",
+            "https://research.meta.ai/blog/muse-glimmer-1-5"
+          ],
+          [
+            "Meta — published model card and weights",
+            "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor assessment: access to AI is not a single spectrum of openness. Provider safety controls, domestic eligibility and permissive weight licenses allocate authority differently. Governments and companies have overlapping security, economic and competitive incentives. Neither centralized restriction nor decentralized execution inherently guarantees safety. This is editorial analysis, not a report of independent model opinions.",
+    "correction": "FOLLOW-UP: The Anthropic announcement adds specific prospective pretraining restrictions and public/internal capability differentiation to previously reported AI-research safeguards. The Japanese and Meta releases are dated December 18; this editorial is dated December 20. No new U.S.–China chip rule is asserted here and prior source links and corrections are retained.",
+    "sources": [
+      [
+        "Anthropic — December 18 safeguards announcement",
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      ],
+      [
+        "NEDO — December 18 joint release",
+        "https://www.nedo.go.jp/news/press/AA5_101993.html"
+      ],
+      [
+        "Noetra — release and eligibility",
+        "https://www.noetra.co.jp/news/press/20261218_01/"
+      ],
+      [
+        "Noetra — model terms",
+        "https://www.noetra.co.jp/models/noetra-110b/"
+      ],
+      [
+        "Meta — December 18 release",
+        "https://research.meta.ai/blog/muse-glimmer-1-5"
+      ],
+      [
+        "Meta — model card and weights",
+        "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 19, 2026",
     "slug": "2026-12-19-entity-list-research-oversight-live-ai-access",
     "title": "U.S. extends chip restrictions to overseas cloud firms; AI researchers struggle to track agent decisions; real-time models expand with new access limits.",
