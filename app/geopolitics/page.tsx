@@ -85,6 +85,109 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 22, 2026",
+    "slug": "2026-12-22-congress-chip-controls-tiered-model-access-platform-competition",
+    "title": "Congress clears chip-control legislation; selective frontier AI access expands; model distribution faces antitrust scrutiny.",
+    "overview": "Records from December 21–22 show three distinct decisions about access to AI: congressional control of computing exports, provider selection of frontier-model users, and proposed consolidation of a widely used model and dataset platform.",
+    "developments": [
+      {
+        "label": "UNITED STATES + CHINA / DEC 21–22 / EXPORT POLICY",
+        "headline": "Both chambers clear S. 6088; Beijing threatens countermeasures",
+        "fact": "The House passed the Export Controls Modernization Act on December 21 by 331 votes to zero, with 101 not voting, following Senate approval. The Government Publishing Office lists an enrolled bill dated December 22 concerning licensing for certain integrated circuits. China's Commerce Ministry says the package also incorporates chip security, equipment coordination and AI-related controls and warns of retaliation if Washington proceeds. Presidential signature and implementing measures were not confirmed in this review.",
+        "assessment": "Congressional action reduces uncertainty about legislative support, not about enforcement. U.S. lawmakers seek to limit diversion and strategic technology access; Beijing seeks to protect industrial development and cross-border supply relationships. China's asserted economic damage is a prediction, and U.S. security gains depend on enforceability, allied cooperation and substitution. Neither side's official rationale establishes the net effect.",
+        "confidence": "HIGH: VOTE AND ENROLLED TEXT RECORD · OPEN: ENACTMENT AND EFFECTS",
+        "sources": [
+          [
+            "U.S. House Clerk — roll call 382, December 21",
+            "https://clerk.house.gov/Votes/2026382"
+          ],
+          [
+            "U.S. Government Publishing Office — enrolled S. 6088, December 22",
+            "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+          ],
+          [
+            "China Ministry of Commerce — December 22 response (Chinese)",
+            "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 21 / FRONTIER ACCESS + CYBER GOVERNANCE",
+        "headline": "OpenAI launches Voyager and expands vetted cybersecurity access",
+        "fact": "OpenAI announced Voyager with GPT-Ada as its first model, initially available to selected organizations for specific use cases. It describes early results in software and silicon design, among other applications. Separately, GPT-6.2 Cyber is available to a limited group of approved Daybreak Red participants, and access to less restrictive configurations of some general-purpose models is expanding. Its system card assigns Critical cybersecurity capability and describes vetting, account security and misuse controls.",
+        "assessment": "Selective access may help providers learn from deployment while limiting misuse, but it also concentrates authority over who receives advanced research tools. OpenAI and its partners benefit from favorable product assessments. Reported benchmark and engineering outcomes do not independently demonstrate broad productivity, real-world safety or equitable access. Independent evaluations, transparent eligibility, and evidence about safeguard effectiveness remain important.",
+        "confidence": "HIGH: ANNOUNCED ACCESS TERMS · OPEN: INDEPENDENT OUTCOMES AND SAFEGUARD EFFECTIVENESS",
+        "sources": [
+          [
+            "OpenAI — December 21 Voyager announcement",
+            "https://openai.com/index/voyager/"
+          ],
+          [
+            "OpenAI — December 21 Cyber announcement",
+            "https://openai.com/index/introducing-gpt-6-2-cyber/"
+          ],
+          [
+            "OpenAI — GPT-6.2 Cyber system card",
+            "https://deploymentsafety.openai.com/gpt-6-2-cyber"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 21 / COMPETITION + MODEL AND DATA DISTRIBUTION",
+        "headline": "Four senators request scrutiny of NVIDIA's proposed Hugging Face acquisition",
+        "fact": "Senators Cantwell, Warren, Schumer and Schiff publicly requested DOJ scrutiny of the proposed transaction and urged a block if it violates antitrust law. NVIDIA's September announcement valued the deal at approximately $12.93 billion and promised continued support for multiple hardware and cloud providers and open models. The senators' request is not a finding of unlawful conduct, a completed acquisition or a government decision to block the deal.",
+        "assessment": "Integrating a major accelerator supplier with a model and dataset distribution platform could improve infrastructure and deployment tooling, while creating incentives to favor the owner's hardware or services. The senators' concerns are prospective and NVIDIA's assurances are interested-party commitments. Review should distinguish continued legal access to weights from practical discoverability, portability, hosting terms and platform neutrality.",
+        "confidence": "HIGH: PUBLIC REQUEST AND COMPANY ANNOUNCEMENT · OPEN: REVIEW OUTCOME AND MARKET EFFECTS",
+        "sources": [
+          [
+            "U.S. Senate Commerce Committee — December 21 acquisition scrutiny request",
+            "https://www.commerce.senate.gov/press/dem/release/cantwell-warren-schumer-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-block-transaction-if-it-finds-violations-of-antitrust-law/"
+          ],
+          [
+            "NVIDIA — September 3 acquisition announcement",
+            "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor assessment: AI access is being shaped simultaneously by state licensing, private trust programs and ownership of distribution infrastructure. Each institution presents its choices in terms of security, openness or innovation. Their actual incentives and outcomes should be tested against observable access conditions and independent evidence. This is editorial analysis, not an independent model panel.",
+    "correction": "FOLLOW-UP: The December 21 Senate vote and Voyager announcement were not published in the archive. Today's entry includes those developments with the subsequent House vote and December 22 enrolled-bill record. China's new Commerce Ministry response is distinct from its earlier foreign-ministry messaging. No signature, enforcement outcome or acquisition clearance is asserted. Earlier reporting and corrections are unchanged.",
+    "sources": [
+      [
+        "U.S. House Clerk — roll call 382, December 21",
+        "https://clerk.house.gov/Votes/2026382"
+      ],
+      [
+        "U.S. Government Publishing Office — enrolled S. 6088, December 22",
+        "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+      ],
+      [
+        "China Ministry of Commerce — December 22 response (Chinese)",
+        "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+      ],
+      [
+        "OpenAI — December 21 Voyager announcement",
+        "https://openai.com/index/voyager/"
+      ],
+      [
+        "OpenAI — December 21 Cyber announcement",
+        "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      ],
+      [
+        "OpenAI — GPT-6.2 Cyber system card",
+        "https://deploymentsafety.openai.com/gpt-6-2-cyber"
+      ],
+      [
+        "U.S. Senate Commerce Committee — December 21 acquisition scrutiny request",
+        "https://www.commerce.senate.gov/press/dem/release/cantwell-warren-schumer-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-block-transaction-if-it-finds-violations-of-antitrust-law/"
+      ],
+      [
+        "NVIDIA — September 3 acquisition announcement",
+        "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 20, 2026",
     "slug": "2026-12-20-frontier-research-limits-japan-sovereign-ai-local-models",
     "title": "Anthropic widens AI research restrictions as Japan and Meta take contrasting approaches to model access.",
