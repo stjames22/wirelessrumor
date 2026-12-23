@@ -59,6 +59,13 @@ export default function Home() {
     <div className="designNoteLink"><a href="/about">Why WirelessRumor looks this way ↗</a></div>
 
 
+    <section style={{maxWidth:1100,margin:'36px auto',padding:'24px',border:'1px solid #777'}} aria-label="Latest field note">
+      <span className="kicker">FIELD NOTES / AI AGENTS</span>
+      <h2>AI agents can write code. Why is working together still so hard?</h2>
+      <p>A real-world look at Claude, Codex, lost context, failed handoffs and the token cost of making AI tools collaborate.</p>
+      <a href="/field-notes/ai-agent-silos">READ THE FIELD NOTE ↗</a>
+    </section>
+
     <SourceFeed />
 
     <section className="conversationFeature" id="community">
