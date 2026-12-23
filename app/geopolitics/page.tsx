@@ -85,6 +85,85 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 23, 2026",
+    "slug": "2026-12-23-shanghai-token-support-frontier-pilot-hong-kong",
+    "title": "Shanghai subsidizes model use; Anthropic reports a frontier research waiting-period pilot; Hong Kong advances AI governance review.",
+    "overview": "New primary records from December 21–23 show how AI adoption, research oversight and accountability can advance together, through public subsidies, private controls and legal review. None of these measures alone demonstrates effective implementation or safety.",
+    "developments": [
+      {
+        "label": "CHINA / SHANGHAI / DEC 23 / INDUSTRIAL POLICY + MODEL ACCESS",
+        "headline": "Shanghai outlines usage-linked token subsidies for AI-driven microenterprises",
+        "fact": "Shanghai published its implementation policy on December 23, issued December 21. The official explanation specifies a basic monthly token allowance of up to 5,000 yuan and a total cap of 50,000 yuan per eligible AI-driven startup microenterprise (OPC). The plan links usage-based subsidies to community services and a municipal platform integrating major models, shared tools, unified identity and compliance assistance. It also encourages public-sector adoption of OPC products.",
+        "assessment": "Subsidizing consumption rather than only infrastructure could help small firms experiment and create demand for model providers. The municipality has incentives to attract startups and demonstrate industrial-policy results; vendors benefit from subsidized usage. The shared platform could simplify access but also concentrate gatekeeping and data-governance decisions. The policy does not establish actual disbursements, eligible model choices, data retention practices or commercial viability after subsidies end.",
+        "confidence": "HIGH: PUBLISHED POLICY AND OFFICIAL CAPS · OPEN: IMPLEMENTATION AND OUTCOMES",
+        "sources": [
+          [
+            "Shanghai municipal government — implementation policy, published December 23 (Chinese)",
+            "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html"
+          ],
+          [
+            "Shanghai municipal government — official policy explanation, December 23 (Chinese)",
+            "https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 21 / RESEARCH OVERSIGHT + DEPLOYED MODELS",
+        "headline": "Anthropic reports first 14-day waiting-period results and launches new Claude models",
+        "fact": "Anthropic reports that an internal pilot restricted use of a new frontier model for capabilities research while permitting safety work. Its estimate of compute used for targeted capabilities work was 0.3% (95% confidence interval 0.1–1.1%), versus 12% (11–14%) in the prior model's first two weeks. It acknowledges difficulty tracing indirect contributions to training data and ended the data-use restriction after the pilot. Separately, it announced general availability of Opus 5.6 and Sonnet 5.6 on December 21, including safeguards that can reroute certain requests to earlier models; Sonnet 5.6 is the announced free-plan default.",
+        "assessment": "This is a substantive follow-up to the earlier proposed pause, not proof that recursive improvement is controlled. The comparison involves different models and an internal classification process, with exclusions and no independent replication established here. Anthropic benefits from both demonstrating safety leadership and selling more capable models. Public availability broadens ordinary access while research filters and internal policies create different access tiers; false positives, traceability, independent verification and competitive incentives remain unresolved.",
+        "confidence": "HIGH: COMPANY ANNOUNCEMENTS · LIMITED: INTERNAL EFFECTIVENESS ESTIMATE AND GENERALIZATION",
+        "sources": [
+          [
+            "Anthropic — December 21 waiting-period pilot report",
+            "https://www.anthropic.com/news/piloting-a-speed-limit"
+          ],
+          [
+            "Anthropic — December 21 Opus 5.6 and Sonnet 5.6 release",
+            "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          ]
+        ]
+      },
+      {
+        "label": "HONG KONG SAR / DEC 23 / LEGAL GOVERNANCE + CHILD PROTECTION",
+        "headline": "Hong Kong convenes first dedicated task-force meeting on minors and social media",
+        "fact": "Hong Kong's Secretary for Justice convened the AI Law and Governance working group and its new minors' social-media task force on December 23. The government reports a preliminary review of more than 600 pieces of principal legislation. The task force will examine AI interactions and possible legislative or administrative measures; the broader strategy includes liability arising from accidents caused by AI products. No new binding child-protection or AI-liability rule was announced in this release.",
+        "assessment": "Hong Kong is seeking to preserve its attractiveness for technology deployment while addressing public safety and accountability. Providers may favor flexible rules, while families and injured users need enforceable protections and remedies. The breadth of a legal review does not prove that existing protections are adequate or that proposed measures will work. Hong Kong's distinct legal jurisdiction must not be treated as a new mainland-wide rule.",
+        "confidence": "HIGH: OFFICIAL MEETING AND REVIEW SCOPE · OPEN: PROPOSALS AND ENFORCEMENT",
+        "sources": [
+          [
+            "Hong Kong SAR government — December 23 AI governance meetings",
+            "https://www.info.gov.hk/gia/general/202612/23/P2026122300227.htm"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor assessment: model access can be widened for ordinary business adoption while constrained for high-risk research and subject to new accountability reviews. Shanghai's official ambitions, Anthropic's self-evaluation and Hong Kong's governance assurances all require evidence of implementation. This is editorial inference, not a panel of independently run AI models.",
+    "correction": "FOLLOW-UP TO DECEMBER 8 AND 20: the earlier announced Anthropic waiting-period experiment and proposed public research filters now have a company-reported pilot result and a model-release announcement. Neither is independent evidence of comprehensive safety. Shanghai's announced allowance is a cap, not a guaranteed cash payment. Hong Kong's review is not enacted legislation. No verified new enactment or implementation of the December 22 U.S. chip-control bill is asserted. Earlier reporting and corrections are unchanged.",
+    "sources": [
+      [
+        "Shanghai municipal government — implementation policy, published December 23 (Chinese)",
+        "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html"
+      ],
+      [
+        "Shanghai municipal government — official policy explanation, December 23 (Chinese)",
+        "https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html"
+      ],
+      [
+        "Anthropic — December 21 waiting-period pilot report",
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      [
+        "Anthropic — December 21 Opus 5.6 and Sonnet 5.6 release",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      [
+        "Hong Kong SAR government — December 23 AI governance meetings",
+        "https://www.info.gov.hk/gia/general/202612/23/P2026122300227.htm"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 22, 2026",
     "slug": "2026-12-22-congress-chip-controls-tiered-model-access-platform-competition",
     "title": "Congress clears chip-control legislation; selective frontier AI access expands; model distribution faces antitrust scrutiny.",
