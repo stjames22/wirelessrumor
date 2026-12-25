@@ -85,6 +85,126 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 25, 2026",
+    "slug": "2026-12-25-india-ai-consultation-kimi-flash-us-enforcement-chip-outlook",
+    "title": "India opens AI governance consultation; Moonshot targets cheaper inference; U.S. agencies prioritize existing law as chip bill awaits signature.",
+    "overview": "New records from December 22–24 separate regulatory proposals from enforceable obligations and announced products from verified capabilities. The American chip bill has gained presidential support in public remarks, but enactment remains unconfirmed.",
+    "developments": [
+      {
+        "label": "INDIA / DEC 24 / DATA GOVERNANCE + AGENT ACCOUNTABILITY",
+        "headline": "India seeks public input on frontier safety testing and delegated agent authority",
+        "fact": "The Ministry of Electronics and Information Technology opened a consultation through January 31, 2027. Questions 9–19 examine revocable agent permissions, audit records, approval requirements, possible mandatory safety evaluations for advanced models, duties for open-weight releases, training-data transparency and cross-border data oversight. The official draft presents options rather than a government decision.",
+        "assessment": "India has incentives to widen affordable AI access while protecting citizens and digital public infrastructure. Upfront testing could reduce preventable harm but impose costs on smaller developers; broad inspection powers would also require due process and independent oversight. The consultation does not establish a licensing regime or a data-localization mandate.",
+        "confidence": "HIGH: OFFICIAL CONSULTATION · OPEN: FINAL RULES AND ENFORCEMENT",
+        "sources": [
+          [
+            "India MeitY — December 24 consultation paper, questions 9–19 and submission deadline",
+            "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf"
+          ],
+          [
+            "MyGov — official consultation portal",
+            "https://innovateindia.mygov.in/ai-consultation/"
+          ]
+        ]
+      },
+      {
+        "label": "CHINA / DEC 22 / DEPLOYED CAPABILITIES + SEMICONDUCTORS",
+        "headline": "Moonshot launches a lower-cost model and reports adaptation to Chinese chips",
+        "fact": "Moonshot announced Kimi K3.2 Flash for its consumer and work products, with a one-million-token context window and image and video inputs. It plans later API access at $0.30 per million input tokens and $1.20 per million output tokens, and a subsequent weights release. The company reports optimization for Huawei Ascend and T-Head accelerators, while acknowledging that its flagship remains stronger and Flash can exceed task boundaries.",
+        "assessment": "Lower inference costs and domestic hardware compatibility could expand adoption even amid chip restrictions. Moonshot has commercial reasons to emphasize cost and compatibility. Its announcement does not establish actual hardware deployment scale, independent quality parity, training independence or completed API and weights releases. Permission controls matter more than prompting alone for enterprise agents.",
+        "confidence": "HIGH: COMPANY ANNOUNCEMENT · LIMITED: PERFORMANCE AND HARDWARE CLAIMS",
+        "sources": [
+          [
+            "Moonshot AI — December 22 Kimi K3.2 Flash technical announcement",
+            "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 23 / REGULATORY AUTHORITY + CORPORATE MESSAGING",
+        "headline": "Federal task force emphasizes existing law, contrasting with a frontier regulator proposal",
+        "fact": "A White House task-force memorandum published this week directs agencies to coordinate enforcement under existing criminal, civil and regulatory powers and consider updated rules where necessary. It describes developer and user accountability as conditional on statutory requirements. OpenAI's December 15 policy proposal instead advocates a federal body that could set capability limits, inspect frontier development and require safety evidence before further advances.",
+        "assessment": "Existing-law enforcement may be faster and more adaptable but may not prevent harms before deployment or resolve every attribution gap. Specialized oversight could improve advance scrutiny while introducing regulatory capture, entry barriers and discretion over model access. The administration and OpenAI each have strategic incentives; neither position establishes effective safeguards or demonstrates that superintelligence has been achieved. No new regulator was created by these documents.",
+        "confidence": "HIGH: PUBLISHED MEMORANDUM AND CORPORATE PROPOSAL · OPEN: LEGISLATIVE OUTCOME",
+        "sources": [
+          [
+            "White House — Super Intelligence Force enforcement memorandum",
+            "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf"
+          ],
+          [
+            "OpenAI Global Affairs — December 15 federal oversight proposal",
+            "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control"
+          ],
+          [
+            "The Next Web — December 23 publication context (secondary)",
+            "https://thenextweb.com/news/trump-ai-task-force-memo-existing-laws-agencies"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / CHINA / DEC 24 / CHIP BILL FOLLOW-UP",
+        "headline": "Trump states intention to sign S. 6088; enactment still not verified",
+        "fact": "On December 24, President Trump publicly indicated that he intended to sign the Export Controls Modernization Act despite expressing economic reservations. The Government Publishing Office lists an enrolled bill dated December 22. No signing notice was identified in the official statements checked December 25.",
+        "assessment": "The remarks reduce uncertainty about presidential intent, not about the law's implementation. Congressional security priorities and executive concerns about commercial consequences can coexist. Watch for a signed-law record and subsequent rules, rather than assuming the trade truce resolves the chip dispute or that Beijing has implemented threatened retaliation.",
+        "confidence": "HIGH: ENROLLED BILL AND REPORTED DIRECT REMARKS · OPEN: ENACTMENT",
+        "sources": [
+          [
+            "U.S. Government Publishing Office — enrolled S. 6088, December 22",
+            "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+          ],
+          [
+            "CBS News — December 24 direct presidential remarks to reporters and interview reporting",
+            "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+          ],
+          [
+            "White House — official statements and bill-signing notices, checked December 25",
+            "https://www.whitehouse.gov/briefings-statements/"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor assessment: the contest over AI is increasingly about affordable inference, enforceable authority and who can inspect or limit advanced systems. Apply the same evidence standard to government assurances, corporate benchmarks and safety proposals. This is editorial analysis, not independent model output.",
+    "correction": "FOLLOW-UP TO DECEMBER 22 AND 24: the president's stated intention to sign is new, but does not change the bill's verified legal status. Moonshot's announced API price and weights release are prospective, not proof of availability. India's paper is a consultation, not enacted regulation. Earlier reporting and corrections remain intact.",
+    "sources": [
+      [
+        "India MeitY — December 24 consultation paper, questions 9–19 and submission deadline",
+        "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf"
+      ],
+      [
+        "MyGov — official consultation portal",
+        "https://innovateindia.mygov.in/ai-consultation/"
+      ],
+      [
+        "Moonshot AI — December 22 Kimi K3.2 Flash technical announcement",
+        "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+      ],
+      [
+        "White House — Super Intelligence Force enforcement memorandum",
+        "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf"
+      ],
+      [
+        "OpenAI Global Affairs — December 15 federal oversight proposal",
+        "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control"
+      ],
+      [
+        "The Next Web — December 23 publication context (secondary)",
+        "https://thenextweb.com/news/trump-ai-task-force-memo-existing-laws-agencies"
+      ],
+      [
+        "U.S. Government Publishing Office — enrolled S. 6088, December 22",
+        "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+      ],
+      [
+        "CBS News — December 24 direct presidential remarks to reporters and interview reporting",
+        "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+      ],
+      [
+        "White House — official statements and bill-signing notices, checked December 25",
+        "https://www.whitehouse.gov/briefings-statements/"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 24, 2026",
     "slug": "2026-12-24-trade-truce-agent-control-wearable-privacy",
     "title": "U.S.–China trade truce extended; OpenAI revises internal agent incident; Dutch court halts Meta glasses sales.",
