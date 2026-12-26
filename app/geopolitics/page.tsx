@@ -85,6 +85,97 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 26, 2026",
+    "slug": "2026-12-26-china-data-market-token-claims-model-access",
+    "title": "China accelerates AI data policy and reports soaring token use; OpenAI narrows access to older hosted models.",
+    "overview": "The December 25 national data conference in Beijing and December 26 official reporting indicate a renewed push to mobilize datasets and computing capacity. A separate December 23 model-access change illustrates how hosted AI availability can depend on provider decisions and residency arrangements.",
+    "developments": [
+      {
+        "label": "CHINA / DEC 25–26 / DATA GOVERNANCE",
+        "headline": "Beijing prioritizes lawful training data and a unified data market",
+        "fact": "China's National Data Administration (NDA) outlined its 2027 agenda on December 25, including industry datasets, public-data access through authorized operators, security rules and a nationwide computing network. On December 26, CCTV reported an agency official's intention to accelerate policy supporting legally obtained data for AI training and inference. The November 26 consultation closed December 6; the NDA reported 564 submissions on December 8. No final text or effective date was identified.",
+        "assessment": "Reducing uncertainty over lawful reuse could lower data acquisition costs for developers and help smaller firms compete. A state-coordinated market could also concentrate control over access and distribution. Data creators, businesses and individuals have different interests in compensation, consent and remedies. The official ambition is not proof that those conflicts are resolved or that access and privacy protections work in practice.",
+        "confidence": "HIGH: OFFICIAL AGENDA AND CONSULTATION · OPEN: FINAL RULES AND IMPLEMENTATION",
+        "sources": [
+          [
+            "China National Data Administration — December 25 conference readout",
+            "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_mobile.html"
+          ],
+          [
+            "CCTV — December 26 report of agency officials, republished by NDA",
+            "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html"
+          ],
+          [
+            "China National Data Administration — November 26 consultation notice",
+            "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a1d5596e-01a2-17aa8b5d-096b"
+          ],
+          [
+            "China National Data Administration — December 8 consultation response count",
+            "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_mobile.html"
+          ]
+        ]
+      },
+      {
+        "label": "CHINA / DEC 26 / ADOPTION + STATE MESSAGING",
+        "headline": "State reporting puts daily token usage above 1.2 quadrillion",
+        "fact": "Xinhua, citing the NDA, reports that daily token usage in China exceeded 1.2 quadrillion by the end of November 2026, compared with 500 trillion in June and 100 billion in early 2024. The published account does not provide a detailed counting methodology or an independently audited dataset.",
+        "assessment": "The reported trajectory is consistent with rapidly expanding inference demand, but token counts alone cannot establish useful output, unique users, economic returns, frontier capability or independence from imported chips. Tokenization, reasoning length, repeated requests and the mix of workloads complicate comparisons across providers and countries. Treat the figures as government-reported adoption indicators, not a verified international ranking.",
+        "confidence": "HIGH: ATTRIBUTED GOVERNMENT CLAIM · LIMITED: INDEPENDENT VALIDATION AND COMPARABILITY",
+        "sources": [
+          [
+            "Xinhua — December 26 attributed NDA token usage figures",
+            "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html"
+          ],
+          [
+            "China National Data Administration — December 25 conference readout",
+            "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_mobile.html"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 23 / MODEL ACCESS",
+        "headline": "OpenAI retires selected GPT-5.6 configurations from hosted products",
+        "fact": "OpenAI's release notes say GPT-5.6 Sol was retired in Chat and Sol and Terra in Work for eligible paid users. The notes identify exceptions for Daybreak Blue and UAE inference-residency workspaces, retain Luna in Work and Codex, and say the change does not affect the API.",
+        "assessment": "Providers have incentives to simplify their hosted model catalog and concentrate resources on newer systems; customers may value reproducibility and continuity more. Residency exceptions illustrate that availability is not uniform. Product retirement is not evidence that the underlying models are technically unavailable or that API access has ended.",
+        "confidence": "HIGH: COMPANY RELEASE NOTES · OPEN: LONG-TERM ACCESS AND MIGRATION EFFECTS",
+        "sources": [
+          [
+            "OpenAI — model release notes, December 23 retirement entry",
+            "https://help.openai.com/en/articles/9624314-model-release-notes"
+          ]
+        ]
+      }
+    ],
+    "messaging": "WirelessRumor assessment: data access, the terms of hosted model availability and the credibility of adoption statistics all influence practical AI deployment. Apply the same scrutiny to government industrial-policy claims and commercial product announcements; neither is an independent benchmark. This is editorial analysis, not an output attributed to another model.",
+    "correction": "REFINEMENT TO DECEMBER 23 AND 25 COVERAGE: national data-policy acceleration is distinct from Shanghai's local token subsidy and Moonshot's product announcement. It does not establish enacted data rules, verified chip self-sufficiency or comparable national AI performance. The hosted model retirement does not extend to the API. No new verified enactment of the U.S. chip bill is asserted here.",
+    "sources": [
+      [
+        "China National Data Administration — December 25 conference readout",
+        "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_mobile.html"
+      ],
+      [
+        "CCTV — December 26 report of agency officials, republished by NDA",
+        "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html"
+      ],
+      [
+        "China National Data Administration — November 26 consultation notice",
+        "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a1d5596e-01a2-17aa8b5d-096b"
+      ],
+      [
+        "China National Data Administration — December 8 consultation response count",
+        "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_mobile.html"
+      ],
+      [
+        "Xinhua — December 26 attributed NDA token usage figures",
+        "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html"
+      ],
+      [
+        "OpenAI — model release notes, December 23 retirement entry",
+        "https://help.openai.com/en/articles/9624314-model-release-notes"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 25, 2026",
     "slug": "2026-12-25-india-ai-consultation-kimi-flash-us-enforcement-chip-outlook",
     "title": "India opens AI governance consultation; Moonshot targets cheaper inference; U.S. agencies prioritize existing law as chip bill awaits signature.",
