@@ -85,6 +85,102 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 28, 2026",
+    "slug": "2026-12-28-china-ai-draft-chip-bill-reversal-gemini-singapore",
+    "title": "China begins reviewing its AI law; Trump reverses on signing chip bill; Gemini restricts cryptanalysis; Singapore charges Megaspeed.",
+    "overview": "Four new developments distinguish proposed legislation, actual criminal charges and an ongoing rollout of model safeguards.",
+    "developments": [
+      {
+        "label": "CHINA / DEC 28 / AI LEGISLATION",
+        "headline": "First reading of an 81-article national AI-law draft",
+        "fact": "State news agency Xinhua reports that the draft was submitted to the National People's Congress Standing Committee on December 28. Its six chapters would provide national coordination, lifecycle safety oversight, tiered regulation, special rules for key AI and liability for safety failures. The full operative text, thresholds, penalties and commencement date were not independently verified. This is a first reading, not enactment.",
+        "assessment": "China is pursuing industrial expansion and state supervision together. Predictable duties could support adoption, but their breadth, enforcement discretion and protection of individual rights depend on the text and implementation. Official claims about public benefit and international inclusiveness are policy aims, not demonstrated outcomes.",
+        "confidence": "HIGH: FIRST READING AND OFFICIAL SUMMARY · OPEN: FINAL TEXT AND ENFORCEMENT",
+        "sources": [
+          [
+            "Xinhua — Chinese-language legislative summary, Dec 28",
+            "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
+          ],
+          [
+            "Xinhua — English-language summary, Dec 28",
+            "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html"
+          ],
+          [
+            "Xinhua — Standing Committee meeting report",
+            "https://www.news.cn/politics/leaders/20261228/7f2318ed687b4fcba11e4cd8fa2eb82f/c.html"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES + CHINA / DEC 27–28 / CHIP CONTROLS",
+        "headline": "Trump now says he will allow S. 6088 to proceed unsigned",
+        "fact": "On December 27, President Trump reversed his December 24 intention to sign the Export Controls Modernization Act, saying he would allow the measure to proceed without signing it. The House committee's December 21 release describes chip-location verification and aligned equipment controls; the enrolled bill is dated December 22. Under Article I, section 7, a bill can become law without signature after ten days excluding Sundays, unless vetoed or congressional adjournment prevents return. Enactment remains unconfirmed. On December 28 China's Foreign Ministry reiterated its warning of countermeasures without specifying new action.",
+        "assessment": "Congressional sponsors emphasize diversion and security risks; the president emphasizes trade costs and domestic manufacturing; Beijing emphasizes sovereignty and supply chains. All have incentives to frame uncertain effects as settled. Controls could slow access to scarce compute while encouraging domestic alternatives. The net effects, timing and claims about lost agricultural purchases need independent evidence.",
+        "confidence": "HIGH: STATEMENTS AND ENROLLED BILL · OPEN: ENACTMENT, RETALIATION AND IMPACT",
+        "sources": [
+          [
+            "President Trump — December 27 public statement",
+            "https://truthsocial.com/@realDonaldTrump/117860386332225859"
+          ],
+          [
+            "U.S. Government Publishing Office — enrolled bill",
+            "https://www.govinfo.gov/app/details/BILLS-119s6088enr/related"
+          ],
+          [
+            "House Select Committee — passage and sponsor rationale",
+            "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+          ],
+          [
+            "National Archives — Constitution, Article I section 7",
+            "https://www.archives.gov/founding-docs/constitution-transcript"
+          ],
+          [
+            "China Foreign Ministry — December 28 briefing",
+            "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261228_12087572.html"
+          ]
+        ]
+      },
+      {
+        "label": "GOOGLE DEEPMIND / DEC 27 / MODEL ACCESS + SECURITY",
+        "headline": "Gemini begins rolling out dedicated cryptanalysis safeguards",
+        "fact": "Google DeepMind says it has begun adding safeguards to Gemini Carbon and Neon against assistance that could undermine widely used cryptography, including relevant mathematical research. It says defensive work, post-quantum migration and educational uses remain supported, acknowledges possible erroneous refusals and plans to clarify its prohibited-use policy. This documents a rollout, not proof that every deployment is covered or that encryption has been broken.",
+        "assessment": "The provider has legitimate security incentives and also controls the boundary of permissible research. Narrow safeguards could reduce misuse while protecting ordinary defensive work; overbroad filters could impede independent research. Independent evaluation of both false refusals and missed harmful requests, with responsible disclosure, is needed to judge the balance.",
+        "confidence": "HIGH: PROVIDER ANNOUNCEMENT · OPEN: COVERAGE AND EFFECTIVENESS",
+        "sources": [
+          [
+            "Google DeepMind — December 27 announcement",
+            "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+          ]
+        ]
+      },
+      {
+        "label": "SINGAPORE / DEC 28 / SEMICONDUCTOR ENFORCEMENT",
+        "headline": "Singapore files criminal charges against Megaspeed",
+        "fact": "Singapore Police announced two charges against Megaspeed International under Singapore's proceeds-of-crime and penal statutes. Police allege a conspiracy to transfer 576 servers containing Nvidia chips, valued at approximately US$161.84 million. They report five individuals and seven companies charged in the wider investigation. These are allegations, not convictions; the announcement does not establish the servers' ultimate destination or a U.S. export-control conviction.",
+        "assessment": "This is a concrete enforcement step distinct from earlier U.S. investigations and trade restrictions. Singapore has incentives to protect its reputation as a trusted trading hub while enforcing its own laws. The case illustrates the complexity of tracking computing hardware through intermediaries; it does not prove every allegation or policy justification in the wider dispute.",
+        "confidence": "HIGH: POLICE ANNOUNCEMENT OF CHARGES · OPEN: ADJUDICATION AND DESTINATION",
+        "sources": [
+          [
+            "Singapore Police Force — December 28 charging announcement",
+            "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Governments and providers are asserting authority at different layers: national AI oversight, cross-border hardware access and individual model requests. Neither national-security claims nor promises of openness settle effectiveness, proportionality or accountability. The records establish actions or stated intentions, not independent proof of their expected outcomes.",
+    "correction": "UPDATE TO DECEMBER 25: Trump's December 27 announcement supersedes his earlier intention to sign S. 6088; no enactment is claimed. UPDATE TO DECEMBER 27: China's AI-law deliberation has now reached first reading; the draft remains pending. Earlier reporting and sources are retained.",
+    "sources": [
+      [
+        "Reuters — presidential reversal, supplementary reporting",
+        "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+      ],
+      [
+        "Reuters — Chinese draft first reading, supplementary reporting",
+        "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 27, 2026",
     "slug": "2026-12-27-open-model-access-saudi-ai-first-china-legislative-agenda",
     "title": "Chinese and Japanese model releases widen access; Saudi Arabia prioritizes measurable AI adoption; Beijing prepares an AI-law deliberation.",
