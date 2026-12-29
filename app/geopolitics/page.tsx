@@ -85,6 +85,102 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 29, 2026",
+    "slug": "2026-12-29-taiwan-chip-diplomacy-robot-controls-voice-agents",
+    "title": "Taiwan responds to chip-control rhetoric; Chinese robotics restrictions take effect; downloadable voice agents and UK oversight advance.",
+    "overview": "Today's review distinguishes a diplomatic response, a previously announced rule reaching its effective date, a public model release and a consumer regulator's guidance.",
+    "developments": [
+      {
+        "label": "TAIWAN + CHINA / DEC 27–29 / CHIP DIPLOMACY",
+        "headline": "Taipei challenges reported presidential remarks as Beijing concludes trade investigations",
+        "fact": "Taiwan's Foreign Ministry responded on December 28 to reported remarks attributed to President Trump linking chip restrictions to a possible attack on Taiwan. It rejected the sovereignty characterization and stressed its semiconductor and investment partnership with the United States. Separately, China's Commerce Ministry said on December 27 that its two reciprocal US trade-barrier investigations had concluded, but did not disclose their findings or announce remedies. Neither statement establishes a formal change in US Taiwan policy, imminent military action or new Chinese retaliatory restrictions.",
+        "assessment": "Taipei has an incentive to protect its security relationships and semiconductor role; Beijing can preserve negotiating leverage by withholding findings; US lawmakers and the administration differ over the security and commercial consequences of export restrictions. Predictions of conflict are not evidence that conflict is inevitable. Specific policy documents and implementation matter more than rhetorical certainty.",
+        "confidence": "HIGH: OFFICIAL RESPONSES · OPEN: POLICY CHANGE AND REMEDIES",
+        "sources": [
+          [
+            "Taiwan Foreign Ministry — December 28 response",
+            "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=123686&sms=273"
+          ],
+          [
+            "China Commerce Ministry — December 27 investigation statement (Chinese)",
+            "https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html"
+          ]
+        ]
+      },
+      {
+        "label": "CHINA / DEC 29 / ROBOTICS EXPORT CONTROLS",
+        "headline": "Previously announced robotics licensing rules reach their effective date",
+        "fact": "Announcement 63, issued November 30 by China's Commerce Ministry and customs administration, specifies December 29 as its commencement date. It requires export authorization for covered legged robots, components and specified dedicated software and technology, including certain training systems. It is not a blanket prohibition on all robotics exports. No licensing outcomes or shipment effects have been independently established.",
+        "assessment": "The government cites security and dual-use concerns, much as US authorities do for advanced chips. Licensing can also affect foreign access to industrial know-how and the competitive position of domestic producers. The actual balance depends on approvals, enforcement and whether buyers have viable alternatives.",
+        "confidence": "HIGH: PUBLISHED RULE AND EFFECTIVE DATE · OPEN: ENFORCEMENT OUTCOMES",
+        "sources": [
+          [
+            "MOFCOM and customs — Announcement 63 (Chinese)",
+            "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html"
+          ],
+          [
+            "MOFCOM — official explanation of the rule",
+            "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2026/art_8d1240fdfc29472fbb6745a63ffeaee5.html"
+          ]
+        ]
+      },
+      {
+        "label": "CHINA / DEC 28–29 / DOWNLOADABLE VOICE AGENTS",
+        "headline": "Ant Group's inclusionAI publishes a full-duplex speech model",
+        "fact": "The developer's public LLaDA3.0-Live repository contains approximately 22.1 GB of files and is labeled Apache 2.0. Its model card describes Chinese and English speech interaction with concurrent listening, speaking and delegation to external agents. The developer reports a 94.3 score on an Artificial Analysis conversational-dynamics benchmark and a 53% pass rate on its cited full-duplex task benchmark. These figures are attributed results; we did not reproduce them or deploy the model.",
+        "assessment": "Downloadable models could broaden access to locally controlled voice interfaces. Local operation alone does not secure recordings or authorize external actions: applications still control credentials, tool permissions and execution. The provider has an interest in highlighting benchmark strengths, and the stated hardware requirements and imperfect task success limit claims of universal readiness.",
+        "confidence": "HIGH: PUBLIC REPOSITORY · LIMITED: REAL-WORLD PERFORMANCE AND SAFETY",
+        "sources": [
+          [
+            "inclusionAI — model card and limitations",
+            "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+          ],
+          [
+            "inclusionAI — public repository files",
+            "https://huggingface.co/inclusionAI/LLaDA3.0-Live/tree/main"
+          ],
+          [
+            "inclusionAI — dated commit history",
+            "https://huggingface.co/inclusionAI/LLaDA3.0-Live/commits/main"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED KINGDOM / DEC 29 / AGENT PERMISSIONS",
+        "headline": "Financial Conduct Authority warns about delegated financial actions",
+        "fact": "The FCA published guidance on December 29 urging consumers to understand and limit agent access, avoid sharing banking credentials and check whether their financial provider permits agent use. Its commissioned survey of 667 UK adults found 12% comfortable with an agent investing a hypothetical £100 without approval of each trade. This measures stated willingness, not actual trading behavior, and is guidance rather than a newly enacted AI law.",
+        "assessment": "The regulator seeks consumer protection while providers seek lower-friction adoption. As agents gain transaction capabilities, granular revocable permissions, auditable actions and explicit approval for high-impact decisions become more important than conversational fluency. The survey cannot establish the prevalence of harmful agent behavior.",
+        "confidence": "HIGH: FCA PUBLICATION · LIMITED: BEHAVIORAL GENERALIZATION",
+        "sources": [
+          [
+            "FCA — December 29 release and survey methodology",
+            "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+          ],
+          [
+            "FCA — consumer guidance on personal AI agents",
+            "https://www.fca.org.uk/consumers/using-personal-ai-agents"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Control over AI now spans physical exports, diplomatic relationships, downloadable models and delegated actions. Security and sovereignty claims from governments deserve the same scrutiny as vendor claims about openness, performance and autonomy. A public announcement establishes what the issuer says or does; it does not independently demonstrate the predicted outcomes.",
+    "correction": "UPDATE TO NOVEMBER 30: Announcement 63 reaches its scheduled effective date today; earlier reporting is preserved. REFINEMENT TO DECEMBER 25 AND 27: Moonshot's current Kimi K3.2 Flash quickstart and model list now describe direct API access, consistent with December 28 reports, while an older indexed pricing page still shows restricted availability. Direct API calls were not tested and downloadable Kimi weights remain unconfirmed. No new enactment of S. 6088 is claimed.",
+    "sources": [
+      [
+        "Reuters — December 29 Taiwan response, supplementary reporting",
+        "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/"
+      ],
+      [
+        "Kimi API Platform — K3.2 Flash quickstart",
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+      ],
+      [
+        "Kimi API Platform — model list",
+        "https://platform.kimi.ai/docs/models"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 28, 2026",
     "slug": "2026-12-28-china-ai-draft-chip-bill-reversal-gemini-singapore",
     "title": "China begins reviewing its AI law; Trump reverses on signing chip bill; Gemini restricts cryptanalysis; Singapore charges Megaspeed.",
