@@ -85,6 +85,82 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 30, 2026",
+    "slug": "2026-12-30-device-data-retention-seedworld-congressional-oversight",
+    "title": "Claude device-data test withdrawn; model retention rules differ; ByteDance previews programmable worlds; Congress schedules oversight.",
+    "overview": "The December 29–30 review finds new evidence about the boundaries of AI access: data collected by client software, conditions for using hosted models, controlled access to physical-world simulation, and legislative scrutiny.",
+    "developments": [
+      {
+        "label": "UNITED STATES / DEC 29–30 / DEVICE DATA GOVERNANCE",
+        "headline": "Anthropic acknowledges an overbroad fraud-prevention test and announces its removal",
+        "fact": "Anthropic's December 29 support notice says its desktop test ran December 15–27 and reached fewer than 10% of users on the affected personal plans. It reports collecting hashed device identifiers, hardware and security configuration, network attributes and other device metadata. The company says chats, document contents and typed text were not collected, but acknowledges the code could have accessed more information than the experiment required. It says the test is disabled, desktop updates remove the code, and collected data is being deleted subject to legal retention exceptions. Related mobile code is reportedly disabled pending removal. These are company statements, not an independent forensic audit.",
+        "assessment": "Fraud prevention and unauthorized account resale are legitimate security concerns, but gathering device attributes creates its own privacy and surveillance risks. A provider has incentives both to prevent abuse and to reassure customers after criticism. Independent verification of actual collection, code scope and deletion would be more persuasive than assurances alone. The same data-minimization and transparency standard should apply to Chinese and American client software.",
+        "confidence": "HIGH: COMPANY DISCLOSURE · OPEN: INDEPENDENT VERIFICATION AND DELETION",
+        "sources": [
+          [
+            "Anthropic — December 29 fraud-test removal notice",
+            "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 30 REVIEW / MODEL ACCESS AND RETENTION",
+        "headline": "Opus 5.6 API access depends on retention eligibility",
+        "fact": "Current Anthropic documentation specifies 30-day retention for Claude Opus 5.6 unless the organization qualifies for zero data retention. Requests on the direct API that fail this requirement are rejected. The migration guide distinguishes eligible Enterprise Frontier Safeguards customers from legacy zero-retention arrangements and says some legacy customers need approval or must accept terms. Opus 5.5 does not have this model-specific requirement. This is a clarification of the December release, not evidence of a new universal policy taking effect today. No API calls were tested.",
+        "assessment": "Retention can support abuse investigation, but creates compliance and confidentiality costs for customers. Tiered eligibility gives a provider control over who can access capabilities under particular data terms. Users with sensitive workloads need to verify their actual contractual and technical configuration; zero retention, no training and local processing are distinct promises.",
+        "confidence": "HIGH: PUBLISHED API REQUIREMENTS · OPEN: ACCOUNT-SPECIFIC ELIGIBILITY",
+        "sources": [
+          [
+            "Anthropic — Opus 5.6 migration guide",
+            "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide"
+          ],
+          [
+            "Anthropic — model-specific API data retention",
+            "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+          ]
+        ]
+      },
+      {
+        "label": "CHINA / DEC 29 / WORLD MODELS AND ROBOTICS",
+        "headline": "ByteDance previews SeedWorld for invited partners",
+        "fact": "ByteDance's model announcement index dates SeedWorld to December 29. The preview combines generated video and sound with controls over camera movement, objects and conditional events. The developer reports that a robotics-adapted version helped train policies that performed better on physical robots than their starting policy. Initial access is limited to invited partners, with a waitlist for others. The announcement does not establish general API availability, downloadable weights or independent production performance.",
+        "assessment": "Controllable simulation could reduce the cost of collecting physical training experience, but vendor benchmarks and selected robot demonstrations do not establish reliable transfer to arbitrary environments. ByteDance has commercial incentives to emphasize fidelity and control, while restricted access limits external replication. This is a useful development in Chinese embodied AI, not proof of national superiority or unrestricted access.",
+        "confidence": "HIGH: ANNOUNCEMENT AND ACCESS TERMS · LIMITED: REPORTED ROBOT PERFORMANCE",
+        "sources": [
+          [
+            "ByteDance Seed — SeedWorld preview and experiments",
+            "https://seed.bytedance.com/en/seedworld"
+          ],
+          [
+            "ByteDance Seed — dated model announcements",
+            "https://seed.bytedance.com/en/blog_list/models"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / DEC 29 / LEGISLATIVE OVERSIGHT",
+        "headline": "House committee incoming chair announces February 9 hearing",
+        "fact": "The Democratic staff of the House Energy and Commerce Committee announced on December 29 that incoming chair Frank Pallone plans a February 9, 2027 hearing with the listed CEOs of Anthropic, Alphabet, Meta, OpenAI and SpaceX. The announcement advocates enforceable AI safeguards. It is a hearing announcement, not an enacted regulatory framework or proof that every listed witness will appear.",
+        "assessment": "Lawmakers can use public testimony to examine whether voluntary commitments are measurable and independently audited. Companies may favor predictable rules that protect users while also raising compliance costs for rivals. Legislators also have political incentives to signal accountability. The hearing's value will depend on evidence, follow-through and actual statutory language rather than public positioning.",
+        "confidence": "HIGH: OFFICIAL HEARING ANNOUNCEMENT · OPEN: TESTIMONY AND LEGISLATION",
+        "sources": [
+          [
+            "House Energy and Commerce Committee Democratic staff — December 29 release",
+            "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Both governments and AI vendors invoke security to justify restrictions. The important distinction is whether those restrictions are proportionate, transparent, reviewable and independently verifiable. Today's disclosures illustrate that physical-device access, hosted data retention and access to simulated environments can matter as much as model benchmarks. No independent model outputs or community activity are represented here.",
+    "correction": "REFINEMENT TO DECEMBER 23: Opus 5.6 has a model-specific API retention condition with eligibility exceptions; this is separate from the desktop fraud test and does not mean all Claude users lost zero retention. CHIP POLICY WATCH: the official enrolled S. 6088 text is available, but today's review did not establish enactment or a new Chinese countermeasure. December 28–29 reporting remains unchanged. New reporting on Beijing's criticism of Taiwan is not treated as evidence of an enacted measure.",
+    "sources": [
+      [
+        "US Government Publishing Office — enrolled S. 6088",
+        "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 29, 2026",
     "slug": "2026-12-29-taiwan-chip-diplomacy-robot-controls-voice-agents",
     "title": "Taiwan responds to chip-control rhetoric; Chinese robotics restrictions take effect; downloadable voice agents and UK oversight advance.",
