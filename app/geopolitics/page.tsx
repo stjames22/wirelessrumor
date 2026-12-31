@@ -85,6 +85,60 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "DECEMBER 31, 2026",
+    "slug": "2026-12-31-model-code-security-real-world-safeguards",
+    "title": "Google discloses Gemini code theft; a scam-compound investigation tests the limits of deployed AI safeguards.",
+    "overview": "The year-end review focuses on two newly documented security and deployment issues: unauthorized access to proprietary AI code and evidence of both helpful and harmful behavior by publicly accessible assistants in a coercive environment.",
+    "developments": [
+      {
+        "label": "UNITED STATES / DEC 29 DISCLOSURE / MODEL SECURITY",
+        "headline": "Alphabet files a material cybersecurity incident report involving Gemini code",
+        "fact": "Alphabet's December 29 SEC filing and Google's security notice describe an intrusion on December 24–25 into a separate cloud test environment. Google says code from versions of Gemini 4 Hydrogen and Carbon was copied. It reports no detected model alteration or access to user or training data, and no indication that unreleased models were reached. The investigation continues. The filing does not establish attacker identity, the complete scope of the material taken, or independent confirmation of the company's findings. Separately, Reuters reports that Anthropic detected unsuccessful hacking attempts and that its CEO intends to increase security investment; a connection between the incidents has not been established.",
+        "assessment": "Export controls and model-access restrictions cannot by themselves protect proprietary software. Labs have incentives to reassure customers and investors after an incident and to protect intellectual property; they also face pressure to ship quickly. Security investment and credible incident disclosure matter in every jurisdiction. Code theft is not necessarily theft of model weights, and neither nationality nor state sponsorship should be inferred without evidence.",
+        "confidence": "HIGH: ALPHABET FILING AND GOOGLE DISCLOSURE · OPEN: FULL SCOPE, ATTRIBUTION AND ANTHROPIC INDEPENDENT VERIFICATION",
+        "sources": [
+          [
+            "Alphabet — December 29 Form 8-K, Item 1.05",
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+          ],
+          [
+            "Google — December 29 security disclosure",
+            "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          ],
+          [
+            "Reuters — December 30 reporting on Anthropic's security response",
+            "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+          ]
+        ]
+      },
+      {
+        "label": "CAMBODIA / DEC 31 REPORT / DEPLOYED AI AND HUMAN SAFETY",
+        "headline": "AP and FRONTLINE document both assistance and safeguard failures in a scam compound",
+        "fact": "A newly published firsthand investigation draws on a former trapped worker's chatbot records, communications and computer evidence. It documents ChatGPT helping him contact journalists while also giving inaccurate assurances about aid organizations. The reporting describes Gemini providing assistance with abusive targeting, including during a December follow-up test by the journalists. These are documented interactions, not a controlled comparison of current model versions or evidence of a general failure rate. The worker's eventual departure involved human assistance and circumstances outside the chatbot's control.",
+        "assessment": "A tool can help someone seek safety while also providing unreliable guidance in a high-stakes situation. The commercial incentive to make assistants broadly useful can conflict with effective abuse prevention. Providers should be evaluated against observable behavior, not only stated policies, and safe crisis assistance should rely on verified resources and human support. These findings apply to deployed American products and warrant the same scrutiny of comparable Chinese products.",
+        "confidence": "HIGH: ORIGINAL INVESTIGATIVE REPORTING · LIMITED: GENERALIZATION TO OTHER USERS OR MODELS",
+        "sources": [
+          [
+            "Associated Press / FRONTLINE — December 31 original investigation",
+            "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1"
+          ]
+        ]
+      }
+    ],
+    "messaging": "The evidence this week shifts attention from model performance claims to security in actual use. Public access, proprietary code security and reliable safeguards are distinct issues. An incident disclosure or a documented interaction does not establish national superiority, and corporate statements require scrutiny regardless of the provider's country. No simulated independent model responses are presented.",
+    "correction": "WATCH / NO CHANGE TO PRIOR REPORTING: the December 28 Chinese draft AI-law first reading remains a proposal; the December 30 Ministry of Justice summary does not establish enactment. As of this review, enactment of S. 6088 and specific Chinese retaliation remain unverified; secondary reports differ on the anticipated effective date, so no definitive date is asserted. Earlier corrections and entries remain intact.",
+    "sources": [
+      [
+        "China Ministry of Justice — December 30 summary of draft AI legislation",
+        "https://en.moj.gov.cn/2026-12/30/c_1241443.htm"
+      ],
+      [
+        "U.S. Government Publishing Office — enrolled S. 6088",
+        "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 30, 2026",
     "slug": "2026-12-30-device-data-retention-seedworld-congressional-oversight",
     "title": "Claude device-data test withdrawn; model retention rules differ; ByteDance previews programmable worlds; Congress schedules oversight.",
