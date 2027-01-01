@@ -85,6 +85,60 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "JANUARY 1, 2027",
+    "slug": "2027-01-01-china-draft-safety-new-york-data-disclosure",
+    "title": "China publishes its AI-law text for consultation; New York's training-data disclosure deadline arrives.",
+    "overview": "Two developments clarify what AI providers may have to disclose, who can intervene in deployed systems, and how legal accountability differs across jurisdictions. China's proposal is not enacted; New York's disclosure obligation is already law.",
+    "developments": [
+      {
+        "label": "CHINA / DEC 31–JAN 1 / DRAFT LAW AND MODEL CONTROL",
+        "headline": "Full draft specifies safety assessments, intervention powers and open-model liability",
+        "fact": "The legislature's draft was released for public comment on December 31, with comments due January 29 according to NPC Observer. Articles 52–53 address extreme risks and require providers to assess safeguards before release or major updates. Article 57 adds safety tests, impact assessments, reporting and human oversight for designated critical AI. Article 63 authorizes emergency suspension or access restrictions under approved plans; Articles 75–76 allow shutdown or destruction in particularly serious cases. Article 74 offers a conditional liability exception for qualifying freely licensed open models, excluding intentional misconduct or gross negligence. Article 45 also retains broad political and other content restrictions. The draft does not impose a general independent pre-release assessment requirement, and Article 81 leaves the effective date blank.",
+        "assessment": "This is a substantive refinement of our December 28 first-reading coverage, not a second announcement of the same bill. Safety obligations can address shared risks while intervention powers and political content rules expand government control. The open-model exception may encourage distribution, but its practical reach depends on final wording and enforcement. Shared concerns about loss of control create an opening for international dialogue, not evidence of a bilateral agreement.",
+        "confidence": "HIGH: PUBLISHED DRAFT TEXT · OPEN: FINAL LAW, IMPLEMENTATION AND INDEPENDENT OVERSIGHT",
+        "sources": [
+          [
+            "NPC legislative draft — Chinese text reproduced on Wikisource",
+            "https://zh.wikisource.org/wiki/中华人民共和国人工智能法（草案）"
+          ],
+          [
+            "NPC Observer — December 31 consultation notice and draft document",
+            "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+          ],
+          [
+            "China Ministry of Justice — official December 30 summary",
+            "https://en.moj.gov.cn/2026-12/30/c_1241443.htm"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / JAN 1 DEADLINE / TRAINING DATA GOVERNANCE",
+        "headline": "New York's enacted training-data transparency law reaches its first disclosure deadline",
+        "fact": "New York's legislative record shows A6578-B was signed December 19 as chapter 507. General Business Law section 1432 requires covered developers to publish training-data documentation by January 1, 2027, and before subsequent covered releases or substantial modifications. It covers generative AI models or services released since January 1, 2022 and offered publicly to New Yorkers, including free access, with specified aviation and federal defense or national-security exceptions. The summary addresses data sources, licensing, protected material, personal information, processing and synthetic data. It does not require releasing the underlying datasets. Compliance by individual providers has not been audited in this review.",
+        "assessment": "Disclosure may help customers and rights holders understand how models are built, but high-level self-reported summaries cannot establish that every training record was lawfully obtained. Providers have incentives to protect trade secrets and minimize compliance costs; rights holders have incentives to demand useful detail. The scope of disclosure for downstream fine-tuners remains an implementation question. Unlike the Chinese proposal, this is an enacted state law with a present deadline, not a nationwide US requirement.",
+        "confidence": "HIGH: ENACTED LEGISLATIVE TEXT AND DEADLINE · OPEN: COMPLIANCE AND ENFORCEMENT",
+        "sources": [
+          [
+            "New York State Senate — A6578-B, chapter 507, signed December 19",
+            "https://www.nysenate.gov/legislation/bills/2025/A6578/amendment/B"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Both states and companies have incentives to present their rules as safety or transparency measures. The meaningful comparison is the specificity of duties, ability to challenge decisions, scope of intervention and quality of independent verification. China combines industrial promotion, safety and political content governance; New York addresses training-data transparency. Neither text demonstrates actual compliance or model superiority.",
+    "correction": "REFINEMENT TO DECEMBER 28 AND 31: the Chinese draft is now available for public consultation, not enacted. CHIP WATCH: January 1 reporting still differs on the date S. 6088 becomes law without signature; the official GPO record reviewed remains an enrolled bill. Do not treat expected enactment or reported potential Chinese retaliation as confirmed implementation. No new model performance or deployment claims are asserted.",
+    "sources": [
+      [
+        "US Government Publishing Office — enrolled S. 6088 and December 22 record",
+        "https://www.govinfo.gov/app/details/BILLS-119s6088enr/summary"
+      ],
+      [
+        "Reuters — January 1 report on anticipated enactment",
+        "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+      ]
+    ]
+  },
+  {
     "date": "DECEMBER 31, 2026",
     "slug": "2026-12-31-model-code-security-real-world-safeguards",
     "title": "Google discloses Gemini code theft; a scam-compound investigation tests the limits of deployed AI safeguards.",
