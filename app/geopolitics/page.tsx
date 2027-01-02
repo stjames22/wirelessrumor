@@ -85,6 +85,72 @@ const briefs = [
 
 const datedEditorialUpdates = [
   {
+    "date": "JANUARY 2, 2027",
+    "slug": "2027-01-02-us-chip-law-arcee-open-weights",
+    "title": "U.S. chip controls become law; Arcee releases two large open-weight base models.",
+    "overview": "Two developments sharpen the distinction between restricting access to advanced computing hardware and expanding access to trained model weights. Neither establishes a durable national advantage.",
+    "developments": [
+      {
+        "label": "UNITED STATES / JAN 2 / SEMICONDUCTOR LAW",
+        "headline": "Congressional sponsor confirms enactment of the chip-control package",
+        "fact": "Senator Jim Banks announced on January 2 that his Overwatch provisions, included in S. 6088, the Export Controls Modernization Act of 2026, had become law. The enrolled text requires individual export licenses for specified advanced chips and mandates denial for defined restricted-chip transactions. It also directs Commerce to issue final rules covering qualifying remote compute access within 60 days; the aggregate compute threshold is to be determined by the agency. The government printing office record reviewed still displays the enrolled bill rather than a numbered public law. Today's reporting describes enactment without presidential signature; a separate public-law record and the implementing rules remain to be checked.",
+        "assessment": "Putting controls into statute limits executive flexibility and increases the significance of congressional oversight. The national-security rationale must be weighed against lost supplier revenue, compliance costs, incentives for domestic Chinese substitution and possible retaliation. The sponsor's claim of lasting US dominance is a political prediction, not an observed outcome. The law does not amount to an immediate blanket ban on all cloud AI or all chips.",
+        "confidence": "HIGH: ENROLLED TEXT AND DATED SPONSOR CONFIRMATION · OPEN: PUBLIC-LAW RECORD, IMPLEMENTATION AND EFFECTIVENESS",
+        "sources": [
+          [
+            "Senator Jim Banks — January 2 enactment announcement",
+            "https://www.banks.senate.gov/news/press-releases/senator-banks-overwatch-act-becomes-law/"
+          ],
+          [
+            "US Government Publishing Office — enrolled S. 6088, full text",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+          ],
+          [
+            "US House Clerk — recorded 331–0 vote",
+            "https://clerk.house.gov/Votes/2026382"
+          ]
+        ]
+      },
+      {
+        "label": "UNITED STATES / JAN 1 RELEASE / OPEN MODEL ACCESS",
+        "headline": "Arcee publishes downloadable Neo-Flash and Neo-Lite base checkpoints",
+        "fact": "Arcee AI's January 1 announcement and model cards identify Neo-Flash-Base as a 426-billion-parameter mixture-of-experts model and Neo-Lite-Base as a 206-billion-parameter model. Both advertise 512K context and use the OpenMDW 1.1 license. The developer lists approximately 340–852 GB and 215–413 GB download sizes respectively, depending on format. These are pretrained completion and fine-tuning checkpoints, not instruction-tuned chat products; post-trained releases are planned. The company reports its own training and evaluation results, which we have not independently reproduced.",
+        "assessment": "The release expands US-origin open-weight options and allows adaptation outside the original provider's hosted API. However, access to weights does not remove hardware costs or prove effective long-context performance. The distinction matters for both US and Chinese open models: assess the license, available artifacts, infrastructure and independently measured task outcomes rather than national origin or advertised parameter count.",
+        "confidence": "HIGH: PUBLISHED RELEASE AND MODEL CARDS · OPEN: INDEPENDENT PERFORMANCE AND DEPLOYMENT",
+        "sources": [
+          [
+            "Arcee AI — January 1 release announcement",
+            "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+          ],
+          [
+            "Arcee AI — Neo-Flash-Base model card",
+            "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+          ],
+          [
+            "Arcee AI — Neo-Lite-Base model card",
+            "https://huggingface.co/arcee-ai/Neo-Lite-Base"
+          ]
+        ]
+      }
+    ],
+    "messaging": "Legislators have incentives to present semiconductor restrictions as security victories; chip suppliers have incentives to defend export markets, and open-weight developers have incentives to emphasize accessibility and technical novelty. None of these interests invalidates their evidence, but their claims of strategic advantage require independent measurements. China's response and the practical effects of US licensing are not yet established here.",
+    "correction": "UPDATE TO DECEMBER 25–JANUARY 1 CHIP WATCH: the January 2 sponsor statement now supports reporting enactment, rather than merely anticipated enactment. Earlier reports differed on the date; we use January 2 as the date of the sponsor's confirmation and retain the earlier records. The enrolled text is not a numbered public-law record. No specific new Chinese countermeasure or independent model benchmark was verified in this review.",
+    "sources": [
+      [
+        "GPO — enrolled bill metadata",
+        "https://www.govinfo.gov/app/details/BILLS-119s6088enr/summary"
+      ],
+      [
+        "Reuters — January 1 report on unsigned enactment and trade tensions",
+        "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+      ],
+      [
+        "The Next Web — January 2 report on law taking effect",
+        "https://thenextweb.com/news/us-chip-law-takes-effect-without-trump-signature"
+      ]
+    ]
+  },
+  {
     "date": "JANUARY 1, 2027",
     "slug": "2027-01-01-china-draft-safety-new-york-data-disclosure",
     "title": "China publishes its AI-law text for consultation; New York's training-data disclosure deadline arrives.",
